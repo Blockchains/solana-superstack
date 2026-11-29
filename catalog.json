@@ -1,25 +1,25 @@
 {
- "generated": "2026-11-28T11:19:14Z",
- "count": 4906,
+ "generated": "2026-11-29T11:10:47Z",
+ "count": 4918,
  "by_category": {
-  "Consumer": 2172,
-  "Infra/Tooling": 2025,
-  "DeFi": 1787,
-  "Other": 1253,
-  "Payments": 965,
-  "AI agents": 811,
-  "Social": 704,
-  "Identity/Privacy": 603,
-  "NFTs": 551,
+  "Consumer": 2179,
+  "Infra/Tooling": 2032,
+  "DeFi": 1790,
+  "Other": 1255,
+  "Payments": 970,
+  "AI agents": 814,
+  "Social": 707,
+  "Identity/Privacy": 608,
+  "NFTs": 553,
   "Gaming": 342,
   "DAO/Governance": 293,
   "DePIN": 244
  },
  "by_framework": {
-  "none detected": 2215,
-  "Anchor": 1774,
-  "Client-only (web3.js/kit)": 1607,
-  "Native (solana-program)": 305,
+  "none detected": 2218,
+  "Anchor": 1779,
+  "Client-only (web3.js/kit)": 1613,
+  "Native (solana-program)": 306,
   "Pinocchio": 40,
   "Poseidon": 23,
   "Bolt (MagicBlock)": 6,
@@ -45128,6 +45128,36 @@
    "files": 33,
    "builds": "unverified",
    "fork_pushed_at": "2026-10-10T13:34:50Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/PaySphere",
+   "fork_url": "https://github.com/Blockchains/PaySphere",
+   "source": "eladmint/PaySphere",
+   "description": "Making Solana's pay.sh services accessable for all   ",
+   "language": null,
+   "languages": [
+    "TypeScript"
+   ],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "DeFi",
+    "Payments",
+    "AI agents",
+    "Infra/Tooling",
+    "Consumer"
+   ],
+   "license": "Apache-2.0",
+   "last_commit": "2026-05-12T01:32:10Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": false,
+   "files": 43,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-05-12T01:32:21Z",
    "readme_injection_flag": false
   },
   {
@@ -159219,6 +159249,373 @@
    "files": 111,
    "builds": "unverified",
    "fork_pushed_at": "2026-06-01T09:06:14Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/privacysafe-payments",
+   "fork_url": "https://github.com/Blockchains/privacysafe-payments",
+   "source": "PrivacySafe/privacysafe-payments",
+   "description": "Payments use x402 via our PrivacySafe.app or AI agents, with USDC or AUDD transferred on Solana directly.",
+   "language": null,
+   "languages": [
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "Shell"
+   ],
+   "frameworks": [
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [],
+   "categories": [
+    "Payments",
+    "NFTs",
+    "AI agents",
+    "Social",
+    "Consumer"
+   ],
+   "license": "AGPL-3.0",
+   "last_commit": "2026-10-13T22:48:14Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": true,
+   "files": 139,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-10-13T22:48:14Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/privagent",
+   "fork_url": "https://github.com/Blockchains/privagent",
+   "source": "aryan877/privagent",
+   "description": "privacy agent for solana asi aritificial super intelligence ",
+   "language": null,
+   "languages": [
+    "Python",
+    "Shell"
+   ],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "AI agents",
+    "Infra/Tooling",
+    "Identity/Privacy",
+    "Consumer"
+   ],
+   "license": null,
+   "last_commit": "2025-10-31T05:25:05Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": false,
+   "files": 16,
+   "builds": "unverified",
+   "fork_pushed_at": "2025-10-31T05:25:06Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/private-payment-tiers-solana",
+   "fork_url": "https://github.com/Blockchains/private-payment-tiers-solana",
+   "source": "merdikim/private-payment-tiers-solana",
+   "description": null,
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "CSS"
+   ],
+   "frameworks": [
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [],
+   "categories": [
+    "Payments",
+    "Infra/Tooling",
+    "Identity/Privacy",
+    "Consumer"
+   ],
+   "license": null,
+   "last_commit": "2026-05-12T01:47:04Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": true,
+   "files": 68,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-05-12T01:47:09Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/private-payroll",
+   "fork_url": "https://github.com/Blockchains/private-payroll",
+   "source": "nanda-1-wq/private-payroll",
+   "description": null,
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "CSS",
+    "JavaScript",
+    "HTML"
+   ],
+   "frameworks": [
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [],
+   "categories": [
+    "Payments",
+    "Infra/Tooling",
+    "Identity/Privacy",
+    "Consumer"
+   ],
+   "license": null,
+   "last_commit": "2026-05-12T22:47:44Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": true,
+   "files": 36,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-05-12T22:47:46Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/privatevote",
+   "fork_url": "https://github.com/Blockchains/privatevote",
+   "source": "feng001-8/privatevote",
+   "description": null,
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "Rust",
+    "CSS",
+    "JavaScript"
+   ],
+   "frameworks": [
+    "Anchor"
+   ],
+   "program_ids": [
+    "8gXFGTbQQztP7boCcXNFZ9kN1EuTietV7J9HSQFaU8eT"
+   ],
+   "categories": [
+    "Other"
+   ],
+   "license": null,
+   "last_commit": "2025-10-27T04:40:25Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 1,
+   "has_package_json": true,
+   "files": 58,
+   "builds": "unverified",
+   "fork_pushed_at": "2025-10-27T04:40:33Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/privax",
+   "fork_url": "https://github.com/Blockchains/privax",
+   "source": "vovkapultik/privax",
+   "description": null,
+   "language": null,
+   "languages": [
+    "Python",
+    "TypeScript",
+    "JavaScript",
+    "Rust",
+    "Solidity",
+    "Circom"
+   ],
+   "frameworks": [
+    "Anchor",
+    "Native (solana-program)"
+   ],
+   "program_ids": [
+    "Fg6PaFpoGXkYsidMpWTK6W2BeZ7FEfcYkg476zPFsLnS"
+   ],
+   "categories": [
+    "Identity/Privacy"
+   ],
+   "license": null,
+   "last_commit": "2025-05-16T15:40:17Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 1,
+   "has_package_json": false,
+   "files": 78,
+   "builds": "unverified",
+   "fork_pushed_at": "2025-05-16T15:40:20Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/privment",
+   "fork_url": "https://github.com/Blockchains/privment",
+   "source": "zethorxos/privment",
+   "description": null,
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "Rust",
+    "Dockerfile",
+    "CSS",
+    "JavaScript"
+   ],
+   "frameworks": [
+    "Anchor",
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [
+    "C3qyHGtVXDTDqKR7ng1Q4ikYK2mKxyqtZLcWpgA1fKZV"
+   ],
+   "categories": [
+    "Payments",
+    "NFTs",
+    "Identity/Privacy"
+   ],
+   "license": null,
+   "last_commit": "2025-08-18T23:38:32Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 2,
+   "has_package_json": true,
+   "files": 72,
+   "builds": "unverified",
+   "fork_pushed_at": "2025-08-18T23:38:32Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/probabl-solana",
+   "fork_url": "https://github.com/Blockchains/probabl-solana",
+   "source": "hkjal1605/probabl-solana",
+   "description": null,
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "Rust",
+    "CSS",
+    "Shell",
+    "JavaScript"
+   ],
+   "frameworks": [
+    "Anchor",
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [
+    "53gtyz9nYzS7vwSbx2v7GeGLrMTas7vCATkjiKvAG1ra"
+   ],
+   "categories": [
+    "DeFi",
+    "Infra/Tooling",
+    "Consumer"
+   ],
+   "license": null,
+   "last_commit": "2026-09-27T06:39:03Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 3,
+   "has_package_json": true,
+   "files": 805,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-09-27T06:39:07Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/probasight",
+   "fork_url": "https://github.com/Blockchains/probasight",
+   "source": "Madubuezejoshua/probasight",
+   "description": null,
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "CSS",
+    "JavaScript"
+   ],
+   "frameworks": [
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [],
+   "categories": [
+    "Infra/Tooling",
+    "Social",
+    "Consumer"
+   ],
+   "license": null,
+   "last_commit": "2026-09-25T00:29:24Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": true,
+   "files": 119,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-09-25T00:32:47Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/probe",
+   "fork_url": "https://github.com/Blockchains/probe",
+   "source": "Abhi1o/probe",
+   "description": null,
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "Shell",
+    "Rust",
+    "JavaScript",
+    "CSS",
+    "Dockerfile"
+   ],
+   "frameworks": [
+    "Anchor"
+   ],
+   "program_ids": [
+    "5vn9WdV1trzRCW3zjPauKnMuQy61w11uq9ZgwjDqrLkj"
+   ],
+   "categories": [
+    "DeFi",
+    "Infra/Tooling",
+    "Social"
+   ],
+   "license": null,
+   "last_commit": "2026-05-12T15:11:56Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": true,
+   "cargo_manifests": 2,
+   "has_package_json": false,
+   "files": 195,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-05-12T15:12:10Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/probe402-check",
+   "fork_url": "https://github.com/Blockchains/probe402-check",
+   "source": "probe402/probe402-check",
+   "description": "Ask probe402's public record about an x402 endpoint before an agent pays it, and re-check a published archive head. MCP server + CLI. Reads public surfaces only. Apache-2.0.",
+   "language": null,
+   "languages": [],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "Other"
+   ],
+   "license": "Apache-2.0",
+   "last_commit": null,
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": false,
+   "files": 0,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-10-01T14:07:30Z",
    "readme_injection_flag": false
   }
  ]

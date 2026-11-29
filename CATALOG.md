@@ -1407,6 +1407,7 @@
 | [PayPerk_v0](repos/PayPerk_v0.md) | Payments, Consumer | - | - | no |
 | [PayPulser](repos/PayPulser.md) | Payments, Infra/Tooling, Consumer | Native (solana-program) | - | no |
 | [PaySim](repos/PaySim.md) | Payments, Consumer | Anchor, Client-only (web3.js/kit) | - | yes |
+| [PaySphere](repos/PaySphere.md) | DeFi, Payments, AI agents, Infra/Tooling, Consumer | - | Apache-2.0 | no |
 | [PayTask](repos/PayTask.md) | DeFi, Payments, Infra/Tooling, Consumer | Client-only (web3.js/kit) | - | no |
 | [PayTrail](repos/PayTrail.md) | Payments | - | - | yes |
 | [Paybitrum](repos/Paybitrum.md) | Payments, Infra/Tooling, Consumer | - | MIT | yes |
@@ -4908,3 +4909,14 @@
 | [pritok](repos/pritok.md) | DeFi, Payments, AI agents, Infra/Tooling, Consumer | Anchor | - | yes |
 | [privacy-program](repos/privacy-program.md) | DeFi, Identity/Privacy | Anchor, Client-only (web3.js/kit) | - | yes |
 | [privacy-x-perps](repos/privacy-x-perps.md) | DeFi, Infra/Tooling, Identity/Privacy, Consumer | Anchor | - | yes |
+| [privacysafe-payments](repos/privacysafe-payments.md) | Payments, NFTs, AI agents, Social, Consumer | Client-only (web3.js/kit) | AGPL-3.0 | yes |
+| [privagent](repos/privagent.md) | AI agents, Infra/Tooling, Identity/Privacy, Consumer | - | - | no |
+| [private-payment-tiers-solana](repos/private-payment-tiers-solana.md) | Payments, Infra/Tooling, Identity/Privacy, Consumer | Client-only (web3.js/kit) | - | yes |
+| [private-payroll](repos/private-payroll.md) | Payments, Infra/Tooling, Identity/Privacy, Consumer | Client-only (web3.js/kit) | - | no |
+| [privatevote](repos/privatevote.md) | Other | Anchor | - | yes |
+| [privax](repos/privax.md) | Identity/Privacy | Anchor, Native (solana-program) | - | yes |
+| [privment](repos/privment.md) | Payments, NFTs, Identity/Privacy | Anchor, Client-only (web3.js/kit) | - | yes |
+| [probabl-solana](repos/probabl-solana.md) | DeFi, Infra/Tooling, Consumer | Anchor, Client-only (web3.js/kit) | - | yes |
+| [probasight](repos/probasight.md) | Infra/Tooling, Social, Consumer | Client-only (web3.js/kit) | - | yes |
+| [probe](repos/probe.md) | DeFi, Infra/Tooling, Social | Anchor | - | no |
+| [probe402-check](repos/probe402-check.md) | Other | - | Apache-2.0 | no |
