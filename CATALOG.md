@@ -4920,3 +4920,13 @@
 | [probasight](repos/probasight.md) | Infra/Tooling, Social, Consumer | Client-only (web3.js/kit) | - | yes |
 | [probe](repos/probe.md) | DeFi, Infra/Tooling, Social | Anchor | - | no |
 | [probe402-check](repos/probe402-check.md) | Other | - | Apache-2.0 | no |
+| [product](repos/product.md) | DeFi, DePIN | - | - | no |
+| [proekt](repos/proekt.md) | Infra/Tooling, Consumer | - | - | yes |
+| [program-roulette](repos/program-roulette.md) | DeFi, Gaming, Infra/Tooling, Consumer | Anchor, Client-only (web3.js/kit) | MIT | yes |
+| [programs](repos/programs.md) | DeFi, NFTs, Infra/Tooling, Social, DAO/Governance, Consumer | Anchor, Client-only (web3.js/kit) | Apache-2.0 | yes |
+| [programs-v1](repos/programs-v1.md) | DeFi, Infra/Tooling, Identity/Privacy | Anchor | - | no |
+| [project](repos/project.md) | Other | - | - | yes |
+| [project-1](repos/project-1.md) | NFTs, Identity/Privacy, Consumer | - | - | no |
+| [project-23-apr-21-47](repos/project-23-apr-21-47.md) | DeFi | Client-only (web3.js/kit) | - | no |
+| [project-aegis](repos/project-aegis.md) | AI agents, Infra/Tooling | - | - | yes |
+| [project-scout](repos/project-scout.md) | Other | Client-only (web3.js/kit) | - | no |
