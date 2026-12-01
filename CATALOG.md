@@ -4930,3 +4930,13 @@
 | [project-23-apr-21-47](repos/project-23-apr-21-47.md) | DeFi | Client-only (web3.js/kit) | - | no |
 | [project-aegis](repos/project-aegis.md) | AI agents, Infra/Tooling | - | - | yes |
 | [project-scout](repos/project-scout.md) | Other | Client-only (web3.js/kit) | - | no |
+| [projectKAIKA](repos/projectKAIKA.md) | Other | - | - | no |
+| [project_axs](repos/project_axs.md) | DePIN | - | - | yes |
+| [projectedenapp.github.io](repos/projectedenapp.github.io.md) | Other | - | - | no |
+| [proleaguegg-solana-contract](repos/proleaguegg-solana-contract.md) | Payments, Gaming, Infra/Tooling, Social, Consumer | Anchor, Client-only (web3.js/kit), Native (solana-program) | NOASSERTION | yes |
+| [promopay](repos/promopay.md) | Infra/Tooling | Anchor, Client-only (web3.js/kit) | MIT | yes |
+| [promptSOL](repos/promptSOL.md) | Payments, Social, Consumer | Client-only (web3.js/kit) | - | no |
+| [prompto](repos/prompto.md) | Other | Client-only (web3.js/kit) | - | no |
+| [promptquest](repos/promptquest.md) | NFTs, Gaming, AI agents, Infra/Tooling, Consumer | - | - | no |
+| [proof-of-alpha](repos/proof-of-alpha.md) | DeFi, Identity/Privacy, Consumer | Anchor, Client-only (web3.js/kit), Pinocchio | - | yes |
+| [proof-of-anchor](repos/proof-of-anchor.md) | Identity/Privacy | Anchor | - | yes |

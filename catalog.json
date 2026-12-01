@@ -1,26 +1,26 @@
 {
- "generated": "2026-11-30T12:39:58Z",
- "count": 4928,
+ "generated": "2026-12-01T20:13:10Z",
+ "count": 4938,
  "by_category": {
-  "Consumer": 2183,
-  "Infra/Tooling": 2037,
-  "DeFi": 1795,
-  "Other": 1257,
-  "Payments": 970,
-  "AI agents": 815,
-  "Social": 708,
-  "Identity/Privacy": 610,
-  "NFTs": 555,
-  "Gaming": 343,
+  "Consumer": 2187,
+  "Infra/Tooling": 2040,
+  "DeFi": 1796,
+  "Other": 1260,
+  "Payments": 972,
+  "AI agents": 816,
+  "Social": 710,
+  "Identity/Privacy": 612,
+  "NFTs": 556,
+  "Gaming": 345,
   "DAO/Governance": 294,
-  "DePIN": 245
+  "DePIN": 246
  },
  "by_framework": {
-  "none detected": 2223,
-  "Anchor": 1782,
-  "Client-only (web3.js/kit)": 1617,
-  "Native (solana-program)": 306,
-  "Pinocchio": 40,
+  "none detected": 2227,
+  "Anchor": 1786,
+  "Client-only (web3.js/kit)": 1622,
+  "Native (solana-program)": 307,
+  "Pinocchio": 41,
   "Poseidon": 23,
   "Bolt (MagicBlock)": 6,
   "Steel": 2,
@@ -159935,6 +159935,319 @@
    "files": 388,
    "builds": "unverified",
    "fork_pushed_at": "2024-10-25T06:08:22Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/projectKAIKA",
+   "fork_url": "https://github.com/Blockchains/projectKAIKA",
+   "source": "kaika-sol/project",
+   "description": null,
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "CSS",
+    "JavaScript"
+   ],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "Other"
+   ],
+   "license": null,
+   "last_commit": "2025-06-28T12:31:47Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": false,
+   "files": 49,
+   "builds": "unverified",
+   "fork_pushed_at": "2025-06-28T12:31:50Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/project_axs",
+   "fork_url": "https://github.com/Blockchains/project_axs",
+   "source": "3uild-3thos/project_axs",
+   "description": null,
+   "language": null,
+   "languages": [
+    "C++",
+    "C"
+   ],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "DePIN"
+   ],
+   "license": null,
+   "last_commit": "2024-06-09T22:55:28Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": false,
+   "files": 56,
+   "builds": "unverified",
+   "fork_pushed_at": "2024-06-09T23:26:22Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/projectedenapp.github.io",
+   "fork_url": "https://github.com/Blockchains/projectedenapp.github.io",
+   "source": "ProjectEdenApp/projectedenapp.github.io",
+   "description": "OpenSource (Web2) Crypto Wallet",
+   "language": null,
+   "languages": [
+    "CSS",
+    "HTML",
+    "JavaScript"
+   ],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "Other"
+   ],
+   "license": null,
+   "last_commit": "2024-05-09T23:40:47Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": false,
+   "files": 10,
+   "builds": "unverified",
+   "fork_pushed_at": "2024-05-09T23:40:56Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/proleaguegg-solana-contract",
+   "fork_url": "https://github.com/Blockchains/proleaguegg-solana-contract",
+   "source": "proleaguegg/solana-contract",
+   "description": "On-chain escrow and payout program for ProLeague bracket tournaments and leaderboards on Solana (Anchor). Entry fees and sponsorships held in PDA escrow, prizes paid by the program, platform fee computed on-chain. Includes the TypeScript SDK.",
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "Rust",
+    "JavaScript"
+   ],
+   "frameworks": [
+    "Anchor",
+    "Client-only (web3.js/kit)",
+    "Native (solana-program)"
+   ],
+   "program_ids": [
+    "matchNmUczmPKteQb9BJ8gRgafaQpDh2oDZJGuLsHfR"
+   ],
+   "categories": [
+    "Payments",
+    "Gaming",
+    "Infra/Tooling",
+    "Social",
+    "Consumer"
+   ],
+   "license": "NOASSERTION",
+   "last_commit": "2026-11-02T09:39:28Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 2,
+   "has_package_json": true,
+   "files": 119,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-11-02T09:44:26Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/promopay",
+   "fork_url": "https://github.com/Blockchains/promopay",
+   "source": "priyanshusbits/promopay",
+   "description": null,
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "Rust",
+    "JavaScript",
+    "CSS"
+   ],
+   "frameworks": [
+    "Anchor",
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [
+    "4LfbU3ApxLM8eADVNyCYZ4c9sLjnd1dS2y8H4FJVYbPE"
+   ],
+   "categories": [
+    "Infra/Tooling"
+   ],
+   "license": "MIT",
+   "last_commit": "2024-10-09T15:43:28Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 2,
+   "has_package_json": true,
+   "files": 72,
+   "builds": "unverified",
+   "fork_pushed_at": "2024-10-09T07:27:37Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/promptSOL",
+   "fork_url": "https://github.com/Blockchains/promptSOL",
+   "source": "altynbks/promptSOL",
+   "description": "Pay-per-request AI on Solana Devnet with upfront price estimates, Phantom payments, streaming Gemini responses, and optional Groq fallback",
+   "language": null,
+   "languages": [
+    "Go",
+    "JavaScript",
+    "CSS",
+    "HTML",
+    "Dockerfile"
+   ],
+   "frameworks": [
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [],
+   "categories": [
+    "Payments",
+    "Social",
+    "Consumer"
+   ],
+   "license": null,
+   "last_commit": "2026-10-07T17:41:55Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": true,
+   "files": 29,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-10-07T17:41:41Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/prompto",
+   "fork_url": "https://github.com/Blockchains/prompto",
+   "source": "buildersacademyai/prompto",
+   "description": "Prompto",
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "CSS",
+    "HTML",
+    "JavaScript"
+   ],
+   "frameworks": [
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [],
+   "categories": [
+    "Other"
+   ],
+   "license": null,
+   "last_commit": "2025-05-28T05:14:11Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": true,
+   "files": 131,
+   "builds": "unverified",
+   "fork_pushed_at": "2025-05-28T05:14:25Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/promptquest",
+   "fork_url": "https://github.com/Blockchains/promptquest",
+   "source": "9slushryo-zawa/promptquest",
+   "description": "Gamified AI-skill challenges where students earn on-chain XP and NFT badges",
+   "language": null,
+   "languages": [],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "NFTs",
+    "Gaming",
+    "AI agents",
+    "Infra/Tooling",
+    "Consumer"
+   ],
+   "license": null,
+   "last_commit": "2026-10-08T09:52:47Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": false,
+   "files": 9,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-10-08T09:52:47Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/proof-of-alpha",
+   "fork_url": "https://github.com/Blockchains/proof-of-alpha",
+   "source": "defaultrac/proof-of-alpha",
+   "description": null,
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "Rust",
+    "CSS",
+    "JavaScript",
+    "Java"
+   ],
+   "frameworks": [
+    "Anchor",
+    "Client-only (web3.js/kit)",
+    "Pinocchio"
+   ],
+   "program_ids": [
+    "9UfB3hWQzQCFg47qjXnTigK2QTSkzSrApx5Z1tq1KkFD",
+    "DkwFvvRSqAqADDVdnnkyDYhG7WqY6uC5htjbJeLYrtoU"
+   ],
+   "categories": [
+    "DeFi",
+    "Identity/Privacy",
+    "Consumer"
+   ],
+   "license": null,
+   "last_commit": "2026-10-05T15:36:50Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 2,
+   "has_package_json": true,
+   "files": 154,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-10-05T15:45:37Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/proof-of-anchor",
+   "fork_url": "https://github.com/Blockchains/proof-of-anchor",
+   "source": "emilbob/proof-of-anchor",
+   "description": "Zero-knowledge proof verification system combining Solana/Anchor, Noir ZK circuits, and React frontend for secure on-chain attestation",
+   "language": null,
+   "languages": [],
+   "frameworks": [
+    "Anchor"
+   ],
+   "program_ids": [],
+   "categories": [
+    "Identity/Privacy"
+   ],
+   "license": null,
+   "last_commit": null,
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 7,
+   "has_package_json": false,
+   "files": 93,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-11-01T07:12:24Z",
    "readme_injection_flag": false
   }
  ]
