@@ -1,24 +1,24 @@
 {
- "generated": "2026-12-01T20:13:10Z",
- "count": 4938,
+ "generated": "2026-12-03T01:20:01Z",
+ "count": 4945,
  "by_category": {
-  "Consumer": 2187,
-  "Infra/Tooling": 2040,
-  "DeFi": 1796,
-  "Other": 1260,
+  "Consumer": 2191,
+  "Infra/Tooling": 2043,
+  "DeFi": 1798,
+  "Other": 1262,
   "Payments": 972,
   "AI agents": 816,
-  "Social": 710,
-  "Identity/Privacy": 612,
+  "Social": 711,
+  "Identity/Privacy": 613,
   "NFTs": 556,
-  "Gaming": 345,
+  "Gaming": 346,
   "DAO/Governance": 294,
   "DePIN": 246
  },
  "by_framework": {
-  "none detected": 2227,
-  "Anchor": 1786,
-  "Client-only (web3.js/kit)": 1622,
+  "none detected": 2230,
+  "Anchor": 1790,
+  "Client-only (web3.js/kit)": 1624,
   "Native (solana-program)": 307,
   "Pinocchio": 41,
   "Poseidon": 23,
@@ -160248,6 +160248,236 @@
    "files": 93,
    "builds": "unverified",
    "fork_pushed_at": "2026-11-01T07:12:24Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/proof-of-build",
+   "fork_url": "https://github.com/Blockchains/proof-of-build",
+   "source": "bakhtiyararzimetov/proof-of-build",
+   "description": "Fair hackathons on Solana: prizes locked in a smart contract, daily on-chain proof of work from GitHub commits.",
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "Rust",
+    "CSS",
+    "Shell",
+    "JavaScript",
+    "HTML"
+   ],
+   "frameworks": [
+    "Anchor",
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [
+    "8GYmgRJ9iRNE9kmBf5HkAfMu23Fdh6ES8XvXMbNdYvJw"
+   ],
+   "categories": [
+    "DeFi",
+    "Infra/Tooling",
+    "Consumer"
+   ],
+   "license": "MIT",
+   "last_commit": "2026-10-02T14:35:27Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 2,
+   "has_package_json": true,
+   "files": 120,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-10-02T14:35:30Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/proof-of-engagement",
+   "fork_url": "https://github.com/Blockchains/proof-of-engagement",
+   "source": "chennethelius/proof-of-engagement",
+   "description": "2025 cypherpunk submission",
+   "language": null,
+   "languages": [
+    "Dart",
+    "C++",
+    "CMake",
+    "Rust",
+    "Shell",
+    "Ruby"
+   ],
+   "frameworks": [
+    "Anchor"
+   ],
+   "program_ids": [
+    "5cCUfaLSDyNMV21cYsMgBrvVfm8JVNTVzVWcFY2V7R8t",
+    "DGMwn7z9fqvaDVXy7tuiXcjvUT8T94Hz5VuTyYo2RPGn",
+    "metaqbxxUerdq28cj1RbAWkYQm3ybzjb6a8bt518x1s"
+   ],
+   "categories": [
+    "Infra/Tooling",
+    "Consumer"
+   ],
+   "license": "MIT",
+   "last_commit": "2025-10-31T06:15:21Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 1,
+   "has_package_json": false,
+   "files": 199,
+   "builds": "unverified",
+   "fork_pushed_at": "2025-10-31T06:15:24Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/proof-of-focus",
+   "fork_url": "https://github.com/Blockchains/proof-of-focus",
+   "source": "drmpaunovic/proof-of-focus",
+   "description": "Behavior-aware decision layer for crypto execution on Solana.",
+   "language": null,
+   "languages": [],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "Other"
+   ],
+   "license": null,
+   "last_commit": "2026-05-10T08:07:30Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": false,
+   "files": 1,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-05-10T08:07:30Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/proof-of-gameplay",
+   "fork_url": "https://github.com/Blockchains/proof-of-gameplay",
+   "source": "TUM-Blockchain-Club/proof-of-gameplay",
+   "description": null,
+   "language": null,
+   "languages": [
+    "Jupyter Notebook",
+    "Python",
+    "TypeScript",
+    "Swift",
+    "HTML",
+    "Dart"
+   ],
+   "frameworks": [
+    "Anchor"
+   ],
+   "program_ids": [
+    "31g5N1BzKGdSJZvHAERYVHLvHFcM7SKU5tsgeTgpTECp",
+    "58aRQ8LWqsrnxgWY77b6DZmT4pxWF17cazq9eG1eU7br"
+   ],
+   "categories": [
+    "Gaming"
+   ],
+   "license": null,
+   "last_commit": "2025-01-04T20:43:01Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 2,
+   "has_package_json": false,
+   "files": 333,
+   "builds": "unverified",
+   "fork_pushed_at": "2025-01-04T20:43:15Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/proof-of-good",
+   "fork_url": "https://github.com/Blockchains/proof-of-good",
+   "source": "madihasiddiqzafar/proof-of-good",
+   "description": null,
+   "language": null,
+   "languages": [
+    "HTML",
+    "JavaScript",
+    "CSS"
+   ],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "Infra/Tooling",
+    "Social",
+    "Identity/Privacy",
+    "Consumer"
+   ],
+   "license": null,
+   "last_commit": "2026-05-10T02:29:02Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": false,
+   "files": 17,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-05-10T02:29:03Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/proof-of-inference",
+   "fork_url": "https://github.com/Blockchains/proof-of-inference",
+   "source": "nyakiomaina/proof-of-inference",
+   "description": null,
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "Rust",
+    "JavaScript",
+    "CSS",
+    "HTML",
+    "Dockerfile"
+   ],
+   "frameworks": [
+    "Anchor",
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [
+    "5s7exNede5PNdwQYH6vguTGNV6K2iT5nQWo1SLrMGWgh",
+    "EFZ1VFf9ws338N9YktYuVQXB8ascEhQ3agtRvVE2rzKF",
+    "EqDLfkt6ZVyTo1ga3KtkFpV93qZFZZqQfpkZgMoDFcaj"
+   ],
+   "categories": [
+    "DeFi",
+    "Consumer"
+   ],
+   "license": null,
+   "last_commit": "2026-09-15T12:42:36Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 6,
+   "has_package_json": true,
+   "files": 76,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-09-15T12:43:19Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/rucmathclass",
+   "fork_url": "https://github.com/Blockchains/rucmathclass",
+   "source": "jsf2007-leo/rucmathclass",
+   "description": "Carnet de classe \u2014 \u4e2d\u6cd5\u6570\u5b66\u73ed\u73ed\u7ea7\u624b\u518c\u7ad9(rucmathclass.com):\u8bfb + \u7ec3",
+   "language": null,
+   "languages": [],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "Other"
+   ],
+   "license": "NOASSERTION",
+   "last_commit": null,
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": false,
+   "files": 0,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-11-01T09:19:29Z",
    "readme_injection_flag": false
   }
  ]
