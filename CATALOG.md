@@ -4953,3 +4953,9 @@
 | [proof-please](repos/proof-please.md) | AI agents, Infra/Tooling, Social, Consumer | Anchor, Client-only (web3.js/kit) | - | yes |
 | [proof_of_mind_next](repos/proof_of_mind_next.md) | Other | - | - | no |
 | [proofapi](repos/proofapi.md) | Infra/Tooling | - | MIT | yes |
+| [proofcert](repos/proofcert.md) | Infra/Tooling, Identity/Privacy | Anchor | MIT | yes |
+| [proofchain](repos/proofchain.md) | Other | - | - | no |
+| [proofdrop](repos/proofdrop.md) | Payments, Infra/Tooling, Consumer | Client-only (web3.js/kit), Native (solana-program) | MIT | yes |
+| [proofforge](repos/proofforge.md) | Payments, AI agents, Infra/Tooling | Client-only (web3.js/kit) | MIT | no |
+| [proofhaus](repos/proofhaus.md) | DeFi, Infra/Tooling | - | - | yes |
+| [prooflink](repos/prooflink.md) | Other | - | MIT | no |

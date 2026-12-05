@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-04T03:56:33Z",
- "count": 4951,
+ "generated": "2026-12-05T11:31:09Z",
+ "count": 4957,
  "by_category": {
-  "Consumer": 2195,
-  "Infra/Tooling": 2048,
-  "DeFi": 1800,
-  "Other": 1262,
-  "Payments": 974,
-  "AI agents": 817,
+  "Consumer": 2196,
+  "Infra/Tooling": 2052,
+  "DeFi": 1801,
+  "Other": 1264,
+  "Payments": 976,
+  "AI agents": 818,
   "Social": 712,
-  "Identity/Privacy": 616,
+  "Identity/Privacy": 617,
   "NFTs": 557,
   "Gaming": 346,
   "DAO/Governance": 295,
   "DePIN": 246
  },
  "by_framework": {
-  "none detected": 2232,
-  "Anchor": 1793,
-  "Client-only (web3.js/kit)": 1627,
-  "Native (solana-program)": 308,
+  "none detected": 2235,
+  "Anchor": 1794,
+  "Client-only (web3.js/kit)": 1629,
+  "Native (solana-program)": 309,
   "Pinocchio": 41,
   "Poseidon": 23,
   "Bolt (MagicBlock)": 6,
@@ -119812,7 +119812,7 @@
    "has_package_json": true,
    "files": 71,
    "builds": "unverified",
-   "fork_pushed_at": "2026-11-27T16:44:47Z",
+   "fork_pushed_at": "2026-12-04T06:53:03Z",
    "readme_injection_flag": false
   },
   {
@@ -160685,6 +160685,189 @@
    "files": 207,
    "builds": "unverified",
    "fork_pushed_at": "2026-10-11T11:43:24Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/proofcert",
+   "fork_url": "https://github.com/Blockchains/proofcert",
+   "source": "proofcertsol/proofcert",
+   "description": "A decentralized, privacy-preserving credential registry that allows educational institutions to issue and verify tamper-proof certificates on Solana.",
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "Rust",
+    "CSS",
+    "JavaScript"
+   ],
+   "frameworks": [
+    "Anchor"
+   ],
+   "program_ids": [
+    "6Adp72HQ38UEmqbvyDT5xxMFumcbkMaacRsS2aiAML2N"
+   ],
+   "categories": [
+    "Infra/Tooling",
+    "Identity/Privacy"
+   ],
+   "license": "MIT",
+   "last_commit": "2026-05-10T05:46:44Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 2,
+   "has_package_json": true,
+   "files": 58,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-05-10T05:46:46Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/proofchain",
+   "fork_url": "https://github.com/Blockchains/proofchain",
+   "source": "monkeypries/proofchain",
+   "description": "Certificate verification app for the Solana hackathon",
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "CSS",
+    "JavaScript",
+    "HTML"
+   ],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "Other"
+   ],
+   "license": null,
+   "last_commit": "2026-05-11T17:46:43Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": true,
+   "files": 22,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-05-11T17:49:51Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/proofdrop",
+   "fork_url": "https://github.com/Blockchains/proofdrop",
+   "source": "talanham19-png/proofdrop",
+   "description": "Provably fair puzzle contests on Solana, with the puse in escrow. Devnet demo: test tokens with no cash alue.",
+   "language": null,
+   "languages": [
+    "JavaScript",
+    "HTML",
+    "Rust"
+   ],
+   "frameworks": [
+    "Client-only (web3.js/kit)",
+    "Native (solana-program)"
+   ],
+   "program_ids": [],
+   "categories": [
+    "Payments",
+    "Infra/Tooling",
+    "Consumer"
+   ],
+   "license": "MIT",
+   "last_commit": "2026-11-01T03:03:49Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": false,
+   "cargo_manifests": 1,
+   "has_package_json": true,
+   "files": 32,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-11-01T03:03:49Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/proofforge",
+   "fork_url": "https://github.com/Blockchains/proofforge",
+   "source": "dl88jing/proofforge",
+   "description": "ProofForge \u2014 Colosseum Crypto World's Fair (Solana agent-spend proofs)",
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "CSS",
+    "JavaScript"
+   ],
+   "frameworks": [
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [],
+   "categories": [
+    "Payments",
+    "AI agents",
+    "Infra/Tooling"
+   ],
+   "license": "MIT",
+   "last_commit": "2026-10-06T07:38:07Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": true,
+   "files": 91,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-10-06T07:38:09Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/proofhaus",
+   "fork_url": "https://github.com/Blockchains/proofhaus",
+   "source": "Proofhaus/proofhaus",
+   "description": null,
+   "language": null,
+   "languages": [
+    "Solidity",
+    "TypeScript",
+    "CSS",
+    "Python",
+    "JavaScript"
+   ],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "DeFi",
+    "Infra/Tooling"
+   ],
+   "license": null,
+   "last_commit": "2026-10-12T09:19:51Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": true,
+   "files": 181,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-10-12T09:19:56Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/prooflink",
+   "fork_url": "https://github.com/Blockchains/prooflink",
+   "source": "ToyeshC/prooflink",
+   "description": "Chainlink for talent. Verify developer skills on-chain. $0.01/query via x402. Built with Solana SAS + pay.sh",
+   "language": null,
+   "languages": [],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "Other"
+   ],
+   "license": "MIT",
+   "last_commit": null,
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": true,
+   "files": 29,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-05-11T23:40:36Z",
    "readme_injection_flag": false
   }
  ]
