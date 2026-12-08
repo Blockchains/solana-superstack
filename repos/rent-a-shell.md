@@ -1,7 +1,7 @@
 # rent-a-shell
 
 - Fork: [Blockchains/rent-a-shell](https://github.com/Blockchains/rent-a-shell)
-- Original: [francoperez03/rent-a-shell](https://github.com/francoperez03/rent-a-shell)
+- Original: [francoperezio/rent-a-shell](https://github.com/francoperezio/rent-a-shell)
 - Description: Real hardware rented by the minute for small teams and their AI agents. Pay in USDC on Solana (x402 + Solana Pay with escrow); Forgers publish robots and get paid per use.
 - Language: None (TypeScript, JavaScript, Rust, Python, Shell, CSS)
 - Frameworks: Anchor
