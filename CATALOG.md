@@ -3328,6 +3328,7 @@
 | [devfridge](repos/devfridge.md) | DeFi, Infra/Tooling, Consumer | Anchor | NOASSERTION | yes |
 | [devite](repos/devite.md) | NFTs | Native (solana-program) | - | yes |
 | [devmatch-maschain](repos/devmatch-maschain.md) | Other | - | - | no |
+| [devolt](repos/devolt.md) | Payments, Infra/Tooling, Identity/Privacy, Consumer | Anchor | NOASSERTION | yes |
 | [devos-decentralized-voting](repos/devos-decentralized-voting.md) | DAO/Governance, Consumer | Anchor, Client-only (web3.js/kit) | - | yes |
 | [devpledge](repos/devpledge.md) | Infra/Tooling, Social, Consumer | Anchor, Client-only (web3.js/kit) | - | no |
 | [dex-naija-whot](repos/dex-naija-whot.md) | DeFi, Gaming, Consumer | Client-only (web3.js/kit) | - | yes |
@@ -3830,7 +3831,6 @@
 | [held](repos/held.md) | DeFi, Payments, Infra/Tooling, Consumer | - | - | yes |
 | [helio-solar-loans](repos/helio-solar-loans.md) | DeFi, Payments, Infra/Tooling | - | - | no |
 | [helm-submission](repos/helm-submission.md) | AI agents, Infra/Tooling, Social, Consumer | - | - | no |
-| [hera-v3-solana-programs](repos/hera-v3-solana-programs.md) | Other | - | - | no |
 | [heraldhq-protocol-.github](repos/heraldhq-protocol-.github.md) | Other | - | - | no |
 | [heritadapp](repos/heritadapp.md) | DeFi, Infra/Tooling, Consumer | Anchor, Client-only (web3.js/kit), Native (solana-program) | - | yes |
 | [hermes](repos/hermes.md) | Other | Pinocchio | - | no |
@@ -4785,3 +4785,75 @@
 | [people3-web](repos/people3-web.md) | Other | - | - | no |
 | [perc5ive](repos/perc5ive.md) | DeFi, DAO/Governance | Pinocchio | MIT | yes |
 | [percolator-launch](repos/percolator-launch.md) | DeFi, Infra/Tooling, Consumer | Client-only (web3.js/kit) | Apache-2.0 | yes |
+| [perfx](repos/perfx.md) | DeFi | Anchor, Client-only (web3.js/kit) | Apache-2.0 | yes |
+| [permadata-protocol](repos/permadata-protocol.md) | NFTs, DePIN, Infra/Tooling | Anchor, Client-only (web3.js/kit) | - | no |
+| [permanence-protocol](repos/permanence-protocol.md) | Infra/Tooling, Consumer | - | MIT | no |
+| [perp](repos/perp.md) | DeFi | - | - | no |
+| [perpetuity](repos/perpetuity.md) | Social | Anchor, Client-only (web3.js/kit) | - | yes |
+| [persona](repos/persona.md) | Other | - | - | no |
+| [personal-ai-assistant](repos/personal-ai-assistant.md) | AI agents | - | - | no |
+| [perun-l2trade-dex](repos/perun-l2trade-dex.md) | DeFi, Payments, Infra/Tooling, Consumer | - | Apache-2.0 | no |
+| [petak_idle_property](repos/petak_idle_property.md) | Other | - | - | no |
+| [petyield](repos/petyield.md) | DeFi, Payments, NFTs, Gaming, Consumer | - | - | no |
+| [pg-frontend](repos/pg-frontend.md) | Gaming, Infra/Tooling, Consumer | - | - | no |
+| [phantom-grid-solana-dvp](repos/phantom-grid-solana-dvp.md) | DeFi, AI agents | Client-only (web3.js/kit) | - | no |
+| [pharmatrace](repos/pharmatrace.md) | Infra/Tooling, Consumer | Anchor | - | yes |
+| [phishguard-ai](repos/phishguard-ai.md) | Other | - | - | no |
+| [phreakin-fun-solana](repos/phreakin-fun-solana.md) | DeFi, Infra/Tooling, Consumer | Anchor, Client-only (web3.js/kit) | MIT | no |
+| [physioloop](repos/physioloop.md) | DeFi, Infra/Tooling | Anchor | - | yes |
+| [pichifi-yieldy](repos/pichifi-yieldy.md) | DeFi, AI agents, Infra/Tooling | - | MIT | yes |
+| [pickler](repos/pickler.md) | AI agents | - | - | yes |
+| [pico](repos/pico.md) | DeFi, Infra/Tooling, Consumer | Anchor | - | yes |
+| [picomart](repos/picomart.md) | DeFi, Payments, AI agents, Consumer | - | - | yes |
+| [pigeon](repos/pigeon.md) | DeFi, Infra/Tooling, Social, Identity/Privacy, Consumer | Anchor | - | yes |
+| [pigxel-web](repos/pigxel-web.md) | Consumer | Client-only (web3.js/kit) | - | no |
+| [pillar](repos/pillar.md) | DeFi, Identity/Privacy, Consumer | Client-only (web3.js/kit), Native (solana-program) | - | yes |
+| [pinata](repos/pinata.md) | DeFi, Payments, Social, Consumer | Anchor | NOASSERTION | yes |
+| [pinkpanta](repos/pinkpanta.md) | Infra/Tooling, Social, Consumer | Client-only (web3.js/kit) | - | no |
+| [pinky](repos/pinky.md) | DeFi, Payments, Consumer | Anchor, Client-only (web3.js/kit) | - | yes |
+| [pinpet-sdk](repos/pinpet-sdk.md) | DeFi, Infra/Tooling, Consumer | Anchor, Client-only (web3.js/kit) | - | no |
+| [pip-bot](repos/pip-bot.md) | DeFi, AI agents | - | - | yes |
+| [pipeline](repos/pipeline.md) | AI agents, Infra/Tooling, Social | - | MIT | yes |
+| [pipon](repos/pipon.md) | NFTs, Infra/Tooling, Identity/Privacy, Consumer | Anchor | GPL-3.0 | yes |
+| [pirate-academy](repos/pirate-academy.md) | NFTs, Infra/Tooling, Consumer | Anchor, Client-only (web3.js/kit) | - | yes |
+| [pisang-biru-buildstation](repos/pisang-biru-buildstation.md) | Other | Anchor, Client-only (web3.js/kit) | - | no |
+| [pistis-pay-saas](repos/pistis-pay-saas.md) | Payments, Infra/Tooling | Client-only (web3.js/kit) | MIT | no |
+| [pixactions](repos/pixactions.md) | DeFi, Payments, Infra/Tooling, Consumer | Anchor | MIT | yes |
+| [pixel-kingdom-wars](repos/pixel-kingdom-wars.md) | NFTs, Gaming, Infra/Tooling, Identity/Privacy, Consumer | Anchor | NOASSERTION | yes |
+| [pixel-market](repos/pixel-market.md) | Other | - | - | yes |
+| [pixelclimb.xyz](repos/pixelclimb.xyz.md) | Gaming | - | - | no |
+| [pixsettle](repos/pixsettle.md) | Payments, Infra/Tooling, Consumer | - | MIT | yes |
+| [placebo](repos/placebo.md) | DeFi, Infra/Tooling, Identity/Privacy | - | MIT | yes |
+| [pladge-smartcontract](repos/pladge-smartcontract.md) | DeFi, Infra/Tooling | - | MIT | yes |
+| [plain](repos/plain.md) | DeFi, Infra/Tooling, Consumer | Anchor, Client-only (web3.js/kit) | - | yes |
+| [plainsign](repos/plainsign.md) | NFTs, Infra/Tooling, Consumer | - | NOASSERTION | yes |
+| [plaipin-app](repos/plaipin-app.md) | NFTs, Infra/Tooling, Consumer | Anchor, Native (solana-program) | - | yes |
+| [planbok-v2-api-tester](repos/planbok-v2-api-tester.md) | Consumer | - | - | no |
+| [plankton-s-cyber-ocean](repos/plankton-s-cyber-ocean.md) | DeFi, AI agents, Infra/Tooling, Consumer | Client-only (web3.js/kit) | NOASSERTION | yes |
+| [platform](repos/platform.md) | Other | Anchor | - | yes |
+| [playchess](repos/playchess.md) | Gaming, Infra/Tooling, Consumer | - | - | no |
+| [playfair](repos/playfair.md) | Other | - | - | no |
+| [playkaboom](repos/playkaboom.md) | DeFi, Gaming, Infra/Tooling, Social | Anchor | - | yes |
+| [playrush](repos/playrush.md) | Other | Client-only (web3.js/kit) | - | no |
+| [pledgebond](repos/pledgebond.md) | DeFi, Payments, Infra/Tooling, Social | - | - | yes |
+| [pledgeguard](repos/pledgeguard.md) | Other | - | - | no |
+| [pledger](repos/pledger.md) | Payments, Infra/Tooling, Consumer | - | MIT | yes |
+| [plemu](repos/plemu.md) | NFTs, Gaming | - | - | yes |
+| [plinto](repos/plinto.md) | DeFi, Social | Anchor | NOASSERTION | yes |
+| [plntd](repos/plntd.md) | Other | Client-only (web3.js/kit) | - | no |
+| [plonk-backend](repos/plonk-backend.md) | Infra/Tooling, Consumer | Client-only (web3.js/kit) | - | no |
+| [plotly](repos/plotly.md) | DeFi, NFTs, Gaming, Infra/Tooling | Anchor, Client-only (web3.js/kit), Native (solana-program) | - | yes |
+| [ploymarketX402](repos/ploymarketX402.md) | DeFi, Payments, Gaming, AI agents, Consumer | Anchor | - | no |
+| [plugin-sendo-worker](repos/plugin-sendo-worker.md) | AI agents | - | - | yes |
+| [plumbline](repos/plumbline.md) | DeFi, Payments, DePIN, Infra/Tooling, Identity/Privacy, Consumer | Anchor | MIT | yes |
+| [plut0x](repos/plut0x.md) | Other | Anchor | MIT | yes |
+| [pnl](repos/pnl.md) | DeFi, NFTs, Infra/Tooling, Social, DAO/Governance, Consumer | Anchor, Native (solana-program) | MIT | yes |
+| [poc](repos/poc.md) | DeFi, Payments, DePIN, AI agents, Infra/Tooling, Identity/Privacy, Consumer | - | - | yes |
+| [poc-program](repos/poc-program.md) | Other | Anchor, Client-only (web3.js/kit), Native (solana-program) | - | yes |
+| [pocket-solana-agent](repos/pocket-solana-agent.md) | DeFi, AI agents, Consumer | Client-only (web3.js/kit) | - | no |
+| [poe-solana](repos/poe-solana.md) | DeFi, Social, DAO/Governance | Anchor | MIT | yes |
+| [poh_network](repos/poh_network.md) | DeFi, Infra/Tooling, Social, Consumer | Client-only (web3.js/kit) | - | yes |
+| [poker_solana](repos/poker_solana.md) | Gaming, Infra/Tooling | Anchor, Client-only (web3.js/kit) | MIT | yes |
+| [pokestonksss](repos/pokestonksss.md) | Gaming, Infra/Tooling, Consumer | Anchor | - | yes |
+| [policyrail](repos/policyrail.md) | Payments, AI agents, Consumer | Client-only (web3.js/kit) | - | no |
+| [pollar](repos/pollar.md) | DeFi, Infra/Tooling, Identity/Privacy, Consumer | - | Apache-2.0 | no |
