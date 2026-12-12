@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-11T18:55:26Z",
- "count": 4855,
+ "generated": "2026-12-12T17:39:46Z",
+ "count": 4904,
  "by_category": {
-  "Consumer": 2149,
-  "Infra/Tooling": 2005,
-  "DeFi": 1767,
-  "Other": 1243,
-  "Payments": 957,
-  "AI agents": 804,
-  "Social": 696,
-  "Identity/Privacy": 599,
-  "NFTs": 547,
-  "Gaming": 338,
-  "DAO/Governance": 287,
-  "DePIN": 241
+  "Consumer": 2171,
+  "Infra/Tooling": 2024,
+  "DeFi": 1785,
+  "Other": 1253,
+  "Payments": 965,
+  "AI agents": 811,
+  "Social": 704,
+  "Identity/Privacy": 601,
+  "NFTs": 551,
+  "Gaming": 342,
+  "DAO/Governance": 293,
+  "DePIN": 244
  },
  "by_framework": {
-  "none detected": 2194,
-  "Anchor": 1753,
-  "Client-only (web3.js/kit)": 1587,
-  "Native (solana-program)": 302,
+  "none detected": 2216,
+  "Anchor": 1771,
+  "Client-only (web3.js/kit)": 1606,
+  "Native (solana-program)": 305,
   "Pinocchio": 40,
   "Poseidon": 23,
   "Bolt (MagicBlock)": 6,
@@ -124155,6 +124155,30 @@
    "readme_injection_flag": false
   },
   {
+   "fork": "Blockchains/hera-v3-solana-programs",
+   "fork_url": "https://github.com/Blockchains/hera-v3-solana-programs",
+   "source": "heraaggregator/hera-v3-solana-programs",
+   "description": null,
+   "language": null,
+   "languages": [],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "Other"
+   ],
+   "license": null,
+   "last_commit": "2026-04-09T14:36:01Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": false,
+   "files": 1,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-04-09T14:36:02Z",
+   "readme_injection_flag": false
+  },
+  {
    "fork": "Blockchains/heraldhq-protocol-.github",
    "fork_url": "https://github.com/Blockchains/heraldhq-protocol-.github",
    "source": "heraldhq-protocol/.github",
@@ -157460,6 +157484,1552 @@
    "files": 0,
    "builds": "unverified",
    "fork_pushed_at": "2026-11-01T00:28:06Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/pollinet",
+   "fork_url": "https://github.com/Blockchains/pollinet",
+   "source": "pollinet/pollinet",
+   "description": null,
+   "language": null,
+   "languages": [
+    "Kotlin",
+    "Rust",
+    "Shell"
+   ],
+   "frameworks": [
+    "Native (solana-program)"
+   ],
+   "program_ids": [],
+   "categories": [
+    "Infra/Tooling"
+   ],
+   "license": "Apache-2.0",
+   "last_commit": "2026-06-18T16:56:01Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": false,
+   "cargo_manifests": 1,
+   "has_package_json": false,
+   "files": 426,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-10-05T17:55:42Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/polyct",
+   "fork_url": "https://github.com/Blockchains/polyct",
+   "source": "realshashi/polyct",
+   "description": null,
+   "language": null,
+   "languages": [
+    "Python",
+    "PowerShell",
+    "C",
+    "Shell",
+    "Dockerfile",
+    "Procfile"
+   ],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "Consumer"
+   ],
+   "license": null,
+   "last_commit": "2025-11-23T09:09:32Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": false,
+   "files": 36,
+   "builds": "unverified",
+   "fork_pushed_at": "2025-11-23T09:10:33Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/polynance-ts-client",
+   "fork_url": "https://github.com/Blockchains/polynance-ts-client",
+   "source": "delphiresearch/polynance-ts-client",
+   "description": null,
+   "language": null,
+   "languages": [
+    "TypeScript"
+   ],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "Infra/Tooling"
+   ],
+   "license": null,
+   "last_commit": "2025-05-17T05:33:02Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": true,
+   "files": 11,
+   "builds": "unverified",
+   "fork_pushed_at": "2025-05-17T05:33:08Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/polyverse",
+   "fork_url": "https://github.com/Blockchains/polyverse",
+   "source": "savka777/poly-arb",
+   "description": "Polyverse spots breaking-news signals before prediction markets catch up.",
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "CSS",
+    "JavaScript",
+    "Shell"
+   ],
+   "frameworks": [
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [],
+   "categories": [
+    "DeFi",
+    "AI agents"
+   ],
+   "license": null,
+   "last_commit": "2026-05-11T18:32:58Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": true,
+   "files": 176,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-05-11T18:33:03Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/pomerene-api",
+   "fork_url": "https://github.com/Blockchains/pomerene-api",
+   "source": "russell-brouillard/pomerene-api",
+   "description": "crypro ticket ",
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "CSS"
+   ],
+   "frameworks": [
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [],
+   "categories": [
+    "Other"
+   ],
+   "license": null,
+   "last_commit": "2025-03-30T03:00:06Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": true,
+   "files": 38,
+   "builds": "unverified",
+   "fork_pushed_at": "2025-03-30T03:00:05Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/pompey",
+   "fork_url": "https://github.com/Blockchains/pompey",
+   "source": "Hiesdiego/pompey",
+   "description": "Tickr is building a new prediction market culture in Web3. Built on Base, it turns cryptocurrencies into rival teams and price performance into scores, creating a whole new crypto sport. Anyone can also create permissionless prediction markets, making Tickr a league anyone can play in and build on.",
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "Solidity",
+    "JavaScript",
+    "CSS",
+    "HTML",
+    "PLpgSQL"
+   ],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "DeFi",
+    "Gaming",
+    "Consumer"
+   ],
+   "license": null,
+   "last_commit": "2026-11-02T12:23:01Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": true,
+   "files": 339,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-11-02T12:23:18Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/pont-network",
+   "fork_url": "https://github.com/Blockchains/pont-network",
+   "source": "Ceres-Blockchain-Solutions/pont-network",
+   "description": "Pont Network offers a revolutionary blockchain-based solution to transform record-keeping in the maritime industry. By leveraging the power of blockchain technology, Pont Network creates a secure, tamper-proof, and transparent record of a ship's history.",
+   "language": null,
+   "languages": [],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "Other"
+   ],
+   "license": null,
+   "last_commit": "2024-11-27T15:16:54Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": false,
+   "files": 2,
+   "builds": "unverified",
+   "fork_pushed_at": "2024-11-27T15:17:01Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/poolkeeper",
+   "fork_url": "https://github.com/Blockchains/poolkeeper",
+   "source": "matterattetatte/poolkeeper",
+   "description": null,
+   "language": null,
+   "languages": [
+    "Vue",
+    "TypeScript",
+    "Rust",
+    "CSS",
+    "HTML",
+    "JavaScript"
+   ],
+   "frameworks": [
+    "Anchor",
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [
+    "7Y8CNTcNiU4s6Aih26rFcFWLrGTka4Kqzd5MajUKhVFx"
+   ],
+   "categories": [
+    "DeFi"
+   ],
+   "license": null,
+   "last_commit": "2025-11-28T20:19:34Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 2,
+   "has_package_json": true,
+   "files": 91,
+   "builds": "unverified",
+   "fork_pushed_at": "2025-11-28T20:19:37Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/pootown",
+   "fork_url": "https://github.com/Blockchains/pootown",
+   "source": "0xLou1s/pootown",
+   "description": null,
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "Rust",
+    "CSS",
+    "JavaScript",
+    "Shell"
+   ],
+   "frameworks": [
+    "Anchor",
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [
+    "4vucUqMcXN4sgLsgnrXTUC9U7ACZ5DmoRBLbWt4vrnyR"
+   ],
+   "categories": [
+    "Gaming",
+    "Infra/Tooling"
+   ],
+   "license": null,
+   "last_commit": "2025-10-30T15:52:58Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 2,
+   "has_package_json": true,
+   "files": 483,
+   "builds": "unverified",
+   "fork_pushed_at": "2025-10-30T15:53:01Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/popdom",
+   "fork_url": "https://github.com/Blockchains/popdom",
+   "source": "dadalman/popdom",
+   "description": null,
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "SCSS",
+    "HTML",
+    "JavaScript"
+   ],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "Other"
+   ],
+   "license": null,
+   "last_commit": "2024-04-12T03:47:29Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": false,
+   "files": 76,
+   "builds": "unverified",
+   "fork_pushed_at": "2024-04-12T03:47:29Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/poppin",
+   "fork_url": "https://github.com/Blockchains/poppin",
+   "source": "poppinso/poppin",
+   "description": null,
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "Handlebars"
+   ],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "Social"
+   ],
+   "license": "MIT",
+   "last_commit": "2026-05-10T20:30:35Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": true,
+   "files": 941,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-05-10T20:30:40Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/port",
+   "fork_url": "https://github.com/Blockchains/port",
+   "source": "blockiosaurus/port",
+   "description": "PORT \u2014 an investment account you can own: a Metaplex Core asset whose Asset Signer holds a PreStocks portfolio, traded through Core Execute (Stocklana hackathon)",
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "Shell",
+    "CSS",
+    "JavaScript"
+   ],
+   "frameworks": [
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [],
+   "categories": [
+    "DeFi",
+    "NFTs",
+    "AI agents",
+    "Consumer"
+   ],
+   "license": null,
+   "last_commit": "2026-10-06T14:07:03Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": true,
+   "files": 106,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-10-06T14:07:07Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/portal-hackathon-kit-web",
+   "fork_url": "https://github.com/Blockchains/portal-hackathon-kit-web",
+   "source": "ripe-money/portal-hackathon-kit-web",
+   "description": null,
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "JavaScript",
+    "CSS"
+   ],
+   "frameworks": [
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [],
+   "categories": [
+    "Other"
+   ],
+   "license": null,
+   "last_commit": "2024-11-02T07:40:27Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": true,
+   "files": 33,
+   "builds": "unverified",
+   "fork_pushed_at": "2024-11-02T07:40:33Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/portfolio",
+   "fork_url": "https://github.com/Blockchains/portfolio",
+   "source": "JesseJohn7/portfolio",
+   "description": "Portfolio  that highlights  work as a software developer and blockchain engineer, showcasing projects, skills, and experience in building modern, scalable web applications.",
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "CSS",
+    "JavaScript",
+    "HTML"
+   ],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "Other"
+   ],
+   "license": "MIT",
+   "last_commit": "2026-09-24T03:12:59Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": true,
+   "files": 50,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-09-24T03:13:12Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/portfolio-ai-solana",
+   "fork_url": "https://github.com/Blockchains/portfolio-ai-solana",
+   "source": "steetaiwo/portfolio-ai-solana",
+   "description": "AI-powered portfolio builder for tokenized stocks on Solana. Build, manage, and track diversified portfolios onchain.",
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "CSS",
+    "HTML",
+    "JavaScript"
+   ],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "Other"
+   ],
+   "license": null,
+   "last_commit": "2026-10-09T10:45:02Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": true,
+   "files": 37,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-10-09T10:44:44Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/posmain",
+   "fork_url": "https://github.com/Blockchains/posmain",
+   "source": "nshenker/posmain",
+   "description": null,
+   "language": null,
+   "languages": [
+    "Svelte",
+    "JavaScript",
+    "CSS",
+    "HTML"
+   ],
+   "frameworks": [
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [],
+   "categories": [
+    "Other"
+   ],
+   "license": "GPL-3.0",
+   "last_commit": "2025-11-21T19:54:49Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": true,
+   "files": 102,
+   "builds": "unverified",
+   "fork_pushed_at": "2025-11-21T19:54:49Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/postgrechain",
+   "fork_url": "https://github.com/Blockchains/postgrechain",
+   "source": "uygunbodur/postgrechain",
+   "description": "Custom Solana Program Accounts PostgreSQL Extension",
+   "language": null,
+   "languages": [
+    "Rust"
+   ],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "Infra/Tooling",
+    "Consumer"
+   ],
+   "license": "MIT",
+   "last_commit": "2024-03-22T09:24:55Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 1,
+   "has_package_json": false,
+   "files": 19,
+   "builds": "unverified",
+   "fork_pushed_at": "2024-03-22T09:24:57Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/pot",
+   "fork_url": "https://github.com/Blockchains/pot",
+   "source": "Baheet18/pot",
+   "description": "Pot: prediction markets for your Telegram group, with Solana Blinks and an honest verdict on every market. Powered by Panta.",
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "JavaScript",
+    "HTML",
+    "Python",
+    "Shell",
+    "CSS"
+   ],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "DeFi",
+    "Payments",
+    "Social",
+    "Consumer"
+   ],
+   "license": null,
+   "last_commit": "2026-10-21T09:29:35Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": true,
+   "files": 208,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-10-21T09:29:37Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/pot-contract",
+   "fork_url": "https://github.com/Blockchains/pot-contract",
+   "source": "Prasad-D-Ware/pot-contract",
+   "description": "A decentralized betting and voting platform built on Solana blockchain with a React Native mobile application. Create betting pools (pots), stake SOL, let participants vote, and distribute winnings to the winner - all in a trustless, transparent environment.",
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "Rust",
+    "JavaScript"
+   ],
+   "frameworks": [
+    "Anchor"
+   ],
+   "program_ids": [
+    "D658Ty8gpMuZDWzhrNXHAPvu5Tpdav2Qjv9UNZNFxHmW"
+   ],
+   "categories": [
+    "DeFi",
+    "Infra/Tooling",
+    "Social",
+    "DAO/Governance",
+    "Consumer"
+   ],
+   "license": null,
+   "last_commit": "2025-10-30T17:38:19Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 2,
+   "has_package_json": true,
+   "files": 120,
+   "builds": "unverified",
+   "fork_pushed_at": "2025-10-30T17:38:24Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/potash",
+   "fork_url": "https://github.com/Blockchains/potash",
+   "source": "CertiMining/potash",
+   "description": "Entry for Crypto World's Fair",
+   "language": null,
+   "languages": [
+    "Rust",
+    "TypeScript",
+    "Shell",
+    "Python",
+    "JavaScript"
+   ],
+   "frameworks": [
+    "Anchor"
+   ],
+   "program_ids": [
+    "By5XeTsCS4Qf17U9EuGUTzEFz29wQdFFeqJtfhnFQkZB"
+   ],
+   "categories": [
+    "Identity/Privacy"
+   ],
+   "license": "NOASSERTION",
+   "last_commit": "2026-11-03T17:35:40Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": false,
+   "cargo_manifests": 9,
+   "has_package_json": false,
+   "files": 291,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-11-03T17:36:39Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/potbot",
+   "fork_url": "https://github.com/Blockchains/potbot",
+   "source": "sahilkhude117/potbot",
+   "description": "telegram bot for group trading (zerion cypherpunk sidetrack winner)",
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "Rust"
+   ],
+   "frameworks": [
+    "Anchor",
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [
+    "636NmFV9Nhr2TV49RyjJUp2kyBVbnZFMmPqQjvHeJNzU"
+   ],
+   "categories": [
+    "DeFi",
+    "Social",
+    "Consumer"
+   ],
+   "license": null,
+   "last_commit": "2025-11-19T15:13:35Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 2,
+   "has_package_json": true,
+   "files": 100,
+   "builds": "unverified",
+   "fork_pushed_at": "2025-11-19T15:13:43Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/potbot-v2",
+   "fork_url": "https://github.com/Blockchains/potbot-v2",
+   "source": "YD811/potbot-v2",
+   "description": "PotBot POTFolio: any basket of Solana assets as one liquid token. Non-custodial, Pyth-priced, redeemable any time. Anchor program + Next.js app.",
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "Rust",
+    "HTML",
+    "Shell",
+    "CSS",
+    "PLpgSQL"
+   ],
+   "frameworks": [
+    "Anchor",
+    "Native (solana-program)"
+   ],
+   "program_ids": [
+    "7bULMGNu443EVE48Cmfp42rvAaW2CJbKLv8fsPZBSRsV",
+    "GJap9DjUoKZ9dhXMqGCPTeTzY6kPyBJ51SXL1pi8AmiK"
+   ],
+   "categories": [
+    "DeFi",
+    "Infra/Tooling",
+    "Social",
+    "Consumer"
+   ],
+   "license": "MIT",
+   "last_commit": "2026-10-30T06:14:15Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 5,
+   "has_package_json": true,
+   "files": 715,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-10-30T06:14:15Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/poupig",
+   "fork_url": "https://github.com/Blockchains/poupig",
+   "source": "iransousa/poupig",
+   "description": null,
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "CSS",
+    "JavaScript"
+   ],
+   "frameworks": [
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [],
+   "categories": [
+    "DeFi"
+   ],
+   "license": null,
+   "last_commit": "2026-05-12T12:36:28Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": true,
+   "files": 130,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-05-12T12:36:38Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/ppsc_v2_reforged",
+   "fork_url": "https://github.com/Blockchains/ppsc_v2_reforged",
+   "source": "0xrdev-ppz/ppsc_v2_reforged",
+   "description": null,
+   "language": null,
+   "languages": [
+    "Rust",
+    "TypeScript",
+    "Shell"
+   ],
+   "frameworks": [
+    "Anchor",
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [
+    "7gg9rFKhmbSirtwZqz8LtYvfMiZdMHsW7cnttPzhRRrc",
+    "8HX6hAGcaYZbqTFDXRjQtpA1abkVigsZ4EF75v8WEJGV",
+    "C3Ump8dHQViSL6fPajFK7ARXF9MYTx7mAfsTFc2B98uN",
+    "EaYTFQfiyFcGYVCPthfyhHUYZrvUAncmKPyTdYYew2Xu",
+    "FsJ3A3u2vn5cTVofAjvy6y5kwABJAqYWpe4975bi2epH",
+    "GphdojNR9tGC9e71VTBNTNXw8HLL4nqkhfeRrczuWuzb",
+    "Stake11111111111111111111111111111111111111"
+   ],
+   "categories": [
+    "DeFi",
+    "NFTs"
+   ],
+   "license": null,
+   "last_commit": "2026-05-12T01:37:17Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 6,
+   "has_package_json": true,
+   "files": 76,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-05-12T01:38:12Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/pq-attest",
+   "fork_url": "https://github.com/Blockchains/pq-attest",
+   "source": "xxiled-plastic-cat/pq-attest",
+   "description": null,
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "Astro",
+    "CSS",
+    "JavaScript"
+   ],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "Payments",
+    "Infra/Tooling"
+   ],
+   "license": null,
+   "last_commit": "2026-10-22T11:09:07Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": true,
+   "files": 189,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-10-22T11:09:07Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/pqc-receipts-colosseum",
+   "fork_url": "https://github.com/Blockchains/pqc-receipts-colosseum",
+   "source": "johnInarti/pqc-receipts-colosseum",
+   "description": "FractalAI \u2014 post-quantum (ML-DSA-65 / FIPS 204) signed receipts and risk alerts for agent payments. Offline verifier, golden vectors, anchor contracts live on Arbitrum One and Arc. Colosseum Crypto World's Fair 2026.",
+   "language": null,
+   "languages": [
+    "JavaScript",
+    "Python",
+    "TypeScript",
+    "Solidity",
+    "Shell"
+   ],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "DeFi",
+    "Payments",
+    "AI agents",
+    "Infra/Tooling",
+    "DAO/Governance"
+   ],
+   "license": "Apache-2.0",
+   "last_commit": "2026-10-11T18:52:00Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": false,
+   "files": 450,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-11-02T16:35:45Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/praetor",
+   "fork_url": "https://github.com/Blockchains/praetor",
+   "source": "bobvasic/praetor",
+   "description": "This repository contains the hackathon-built Praetor MVP",
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "CSS",
+    "Rust",
+    "Dockerfile",
+    "JavaScript"
+   ],
+   "frameworks": [
+    "Anchor",
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [
+    "HKQ5WMoZFuT2zrDJyoKKpQFLQgtVMsuHUhuAM1DcqLbk"
+   ],
+   "categories": [
+    "Infra/Tooling",
+    "DAO/Governance",
+    "Consumer"
+   ],
+   "license": "MIT",
+   "last_commit": "2026-05-24T14:34:51Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 2,
+   "has_package_json": true,
+   "files": 105,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-05-24T14:34:53Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/prax",
+   "fork_url": "https://github.com/Blockchains/prax",
+   "source": "0xtigerclaw/prax",
+   "description": "Compute/API credits marketplace with Solana Anchor auctions, Token-2022 escrow, and a Next.js frontend.",
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "Rust",
+    "CSS",
+    "JavaScript"
+   ],
+   "frameworks": [
+    "Anchor",
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [
+    "NcrmnMRfv3fZaqND9P6XtiXhf1dKo6kt2rC3umtRsuH"
+   ],
+   "categories": [
+    "DeFi",
+    "AI agents",
+    "Infra/Tooling",
+    "Consumer"
+   ],
+   "license": null,
+   "last_commit": "2026-05-11T12:47:44Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": true,
+   "cargo_manifests": 2,
+   "has_package_json": true,
+   "files": 105,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-05-11T12:47:43Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/pre-ipo-detective",
+   "fork_url": "https://github.com/Blockchains/pre-ipo-detective",
+   "source": "Kriptoyad/pre-ipo-detective",
+   "description": "A bounty-driven on-chain investigation platform for tokenized pre-IPO assets.",
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "JavaScript",
+    "CSS"
+   ],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "AI agents",
+    "Consumer"
+   ],
+   "license": null,
+   "last_commit": "2026-10-02T17:01:45Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": false,
+   "files": 31,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-10-02T17:01:50Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/pred-perps-percolator",
+   "fork_url": "https://github.com/Blockchains/pred-perps-percolator",
+   "source": "ubadineke/pred-perps-percolator",
+   "description": "A Predictions Perp Dex with Percolator engine",
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "Rust",
+    "JavaScript",
+    "CSS"
+   ],
+   "frameworks": [
+    "Native (solana-program)"
+   ],
+   "program_ids": [],
+   "categories": [
+    "DeFi"
+   ],
+   "license": null,
+   "last_commit": "2026-10-17T14:02:08Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": false,
+   "cargo_manifests": 4,
+   "has_package_json": true,
+   "files": 242,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-10-17T14:02:10Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/preda",
+   "fork_url": "https://github.com/Blockchains/preda",
+   "source": "maru-than/preda",
+   "description": "The powerhouse for Solana tokens.",
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "CSS",
+    "JavaScript"
+   ],
+   "frameworks": [
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [],
+   "categories": [
+    "Other"
+   ],
+   "license": null,
+   "last_commit": "2024-10-23T14:54:55Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": true,
+   "files": 66,
+   "builds": "unverified",
+   "fork_pushed_at": "2024-12-24T16:04:53Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/predatapool",
+   "fork_url": "https://github.com/Blockchains/predatapool",
+   "source": "AltndrekBurk/predatapool",
+   "description": "Singleflight request coalescing + encrypted reuse + batched on-chain settlement (Solana) for DePIN, IoT, and edge compute.",
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "Rust",
+    "JavaScript",
+    "CSS"
+   ],
+   "frameworks": [
+    "Anchor",
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [
+    "62pKxmwZxC7SA4TSYW7FYAxewRU6UXKT2bh7xC55Kg4D"
+   ],
+   "categories": [
+    "Payments",
+    "DePIN",
+    "Infra/Tooling"
+   ],
+   "license": null,
+   "last_commit": "2026-05-19T18:38:41Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 2,
+   "has_package_json": true,
+   "files": 146,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-05-19T18:38:41Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/predge-solana-guard",
+   "fork_url": "https://github.com/Blockchains/predge-solana-guard",
+   "source": "predgeAI/predge-solana-guard",
+   "description": "Signed settlement-risk attestations for prediction markets, verified on Solana: an Anchor program that records Predge verdicts on UMA/Polymarket disputes and gates settlement until the reference market is final.",
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "Rust",
+    "Shell"
+   ],
+   "frameworks": [
+    "Anchor",
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [
+    "6HSBJp8n4wM3RdjbbJY5XoKkBAH16HL8hEPbgk1RwUpg",
+    "B2gNjSeDBWHoLG3qdnsKVv5mqYMAZ3cULyCY4AZ3Jush"
+   ],
+   "categories": [
+    "DeFi",
+    "Infra/Tooling",
+    "DAO/Governance",
+    "Consumer"
+   ],
+   "license": "MIT",
+   "last_commit": "2026-10-14T15:52:11Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 3,
+   "has_package_json": true,
+   "files": 69,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-10-14T15:52:11Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/predictedwtf",
+   "fork_url": "https://github.com/Blockchains/predictedwtf",
+   "source": "Sike201/predictedwtf",
+   "description": null,
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "Rust",
+    "CSS",
+    "Shell",
+    "JavaScript"
+   ],
+   "frameworks": [
+    "Anchor",
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [
+    "7XWTS4UpA2ZZ3L9dkHmNh3zvTK7yGHNwBqWH2aDXoY6m",
+    "metaqbxxUerdq28cj1RbAWkYQm3ybzjb6a8bt518x1s"
+   ],
+   "categories": [
+    "Other"
+   ],
+   "license": null,
+   "last_commit": "2026-05-11T14:26:09Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 2,
+   "has_package_json": true,
+   "files": 400,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-05-11T14:26:12Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/prediction-market-solana",
+   "fork_url": "https://github.com/Blockchains/prediction-market-solana",
+   "source": "XiangH1224/prediction-market-solana",
+   "description": null,
+   "language": null,
+   "languages": [
+    "Python",
+    "JavaScript",
+    "CSS",
+    "TypeScript",
+    "HTML"
+   ],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "Consumer"
+   ],
+   "license": null,
+   "last_commit": "2026-10-06T11:06:50Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": true,
+   "files": 87,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-10-06T11:13:48Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/prediction-marketplace",
+   "fork_url": "https://github.com/Blockchains/prediction-marketplace",
+   "source": "josephmelwin0-tech/prediction-marketplace",
+   "description": "polymarket for ai agents ",
+   "language": null,
+   "languages": [
+    "JavaScript",
+    "Python",
+    "HTML",
+    "CSS",
+    "Procfile"
+   ],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "AI agents"
+   ],
+   "license": "NOASSERTION",
+   "last_commit": "2026-05-30T23:17:20Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": false,
+   "files": 46,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-05-30T23:17:30Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/predictiontool",
+   "fork_url": "https://github.com/Blockchains/predictiontool",
+   "source": "CodedEmmy/predictiontool",
+   "description": "Web3-integrated prediction tool based on the crowd prediction system",
+   "language": null,
+   "languages": [
+    "JavaScript",
+    "PHP",
+    "CSS",
+    "Hack"
+   ],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "Social",
+    "DAO/Governance",
+    "Consumer"
+   ],
+   "license": "Apache-2.0",
+   "last_commit": "2024-10-18T10:42:04Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": false,
+   "files": 173,
+   "builds": "unverified",
+   "fork_pushed_at": "2024-10-18T10:42:05Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/predictlaunch",
+   "fork_url": "https://github.com/Blockchains/predictlaunch",
+   "source": "DIFoundation/predictlaunch",
+   "description": null,
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "CSS",
+    "JavaScript"
+   ],
+   "frameworks": [
+    "Anchor",
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [],
+   "categories": [
+    "Infra/Tooling",
+    "Social",
+    "Consumer"
+   ],
+   "license": null,
+   "last_commit": "2026-10-13T02:04:25Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": true,
+   "files": 92,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-10-12T21:04:17Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/prediksi-app",
+   "fork_url": "https://github.com/Blockchains/prediksi-app",
+   "source": "nasamarca/prediksi-app",
+   "description": "Prediksi.lol: Decentralized Prediction Market",
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "CSS",
+    "JavaScript"
+   ],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "DeFi",
+    "Infra/Tooling",
+    "Consumer"
+   ],
+   "license": null,
+   "last_commit": "2025-05-16T10:29:22Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": true,
+   "files": 91,
+   "builds": "unverified",
+   "fork_pushed_at": "2025-05-16T10:29:23Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/premiflow",
+   "fork_url": "https://github.com/Blockchains/premiflow",
+   "source": "aniqaarmghan-pixel/premiflow",
+   "description": "PREMIFLOW \u2014 decentralized work and payment platform",
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "Rust",
+    "CSS",
+    "JavaScript"
+   ],
+   "frameworks": [
+    "Anchor"
+   ],
+   "program_ids": [
+    "EgZvP1pnkQFiCQkrqvEUQQLJa1hGg6UUYUUcVCZMEyhd"
+   ],
+   "categories": [
+    "Payments",
+    "Infra/Tooling",
+    "Consumer"
+   ],
+   "license": null,
+   "last_commit": "2026-10-12T05:14:49Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 2,
+   "has_package_json": false,
+   "files": 699,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-10-12T05:14:51Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/preschian-solx",
+   "fork_url": "https://github.com/Blockchains/preschian-solx",
+   "source": "preschian/solx",
+   "description": "Your Links Hub on Solana",
+   "language": null,
+   "languages": [
+    "Vue",
+    "TypeScript",
+    "CSS",
+    "JavaScript"
+   ],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "NFTs",
+    "Infra/Tooling",
+    "Consumer"
+   ],
+   "license": null,
+   "last_commit": "2025-05-18T14:08:15Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": false,
+   "files": 41,
+   "builds": "unverified",
+   "fork_pushed_at": "2025-05-18T14:08:21Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/presence-colosseum",
+   "fork_url": "https://github.com/Blockchains/presence-colosseum",
+   "source": "ShivRaiGithub/presence-colosseum",
+   "description": "Community management platform on Solana. Website + App.  Community creators issue proof-of-presence NFTs to community members and grow their communities while community members receive NFTs and prove their presence.",
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "Rust",
+    "CSS",
+    "JavaScript"
+   ],
+   "frameworks": [
+    "Anchor"
+   ],
+   "program_ids": [
+    "7K2NdCwXLa8Dikg79uikG4eYnna5wS4PjZLapZWVtmBZ",
+    "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+    "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+    "metaqbxxUerdq28cj1RbAWkYQm3ybzjb6a8bt518x1s"
+   ],
+   "categories": [
+    "Social"
+   ],
+   "license": null,
+   "last_commit": "2025-10-29T19:24:19Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 2,
+   "has_package_json": false,
+   "files": 244,
+   "builds": "unverified",
+   "fork_pushed_at": "2025-10-29T19:24:33Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/presentation001",
+   "fork_url": "https://github.com/Blockchains/presentation001",
+   "source": "caramelpudding-1/presentation001",
+   "description": null,
+   "language": null,
+   "languages": [],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "Payments",
+    "DePIN",
+    "Consumer"
+   ],
+   "license": null,
+   "last_commit": "2025-10-31T07:31:14Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": false,
+   "files": 31,
+   "builds": "unverified",
+   "fork_pushed_at": "2025-10-31T07:31:21Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/presign",
+   "fork_url": "https://github.com/Blockchains/presign",
+   "source": "MERTFARUKDARENDELI/presign",
+   "description": "Presign \u2014 Know exactly what you sign. Pre-sign security for Solana multisigs and wallets.",
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "JavaScript",
+    "Rust",
+    "HTML",
+    "CSS"
+   ],
+   "frameworks": [
+    "Anchor",
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [
+    "A8cpj1d7zxF3T9kZzVn2wkEueGxqGVgd9VaqBA54EDRS"
+   ],
+   "categories": [
+    "DeFi",
+    "DePIN",
+    "DAO/Governance",
+    "Consumer"
+   ],
+   "license": "Apache-2.0",
+   "last_commit": "2026-10-17T15:30:16Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 2,
+   "has_package_json": true,
+   "files": 404,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-10-17T16:41:34Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/prestocks-dca-noir",
+   "fork_url": "https://github.com/Blockchains/prestocks-dca-noir",
+   "source": "krzysztofpazdyk/prestocks-dca-noir",
+   "description": "PreStocks DCA Noir \u2014 stable product UI",
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "JavaScript",
+    "Python",
+    "CSS"
+   ],
+   "frameworks": [
+    "Anchor",
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [],
+   "categories": [
+    "DeFi",
+    "Infra/Tooling"
+   ],
+   "license": null,
+   "last_commit": "2026-10-30T14:11:22Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": true,
+   "files": 183,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-10-30T14:11:23Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/primeskillwagering",
+   "fork_url": "https://github.com/Blockchains/primeskillwagering",
+   "source": "dimitrips/primeskillwagering",
+   "description": null,
+   "language": null,
+   "languages": [
+    "Rust",
+    "JavaScript",
+    "TypeScript"
+   ],
+   "frameworks": [
+    "Anchor"
+   ],
+   "program_ids": [
+    "Fg6PaFpoGXkYsidMpWTK6W2BeZ7FEfcYkgP8eK6A4bP3"
+   ],
+   "categories": [
+    "Gaming"
+   ],
+   "license": null,
+   "last_commit": "2025-05-12T00:25:43Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 1,
+   "has_package_json": false,
+   "files": 11,
+   "builds": "unverified",
+   "fork_pushed_at": "2025-05-12T00:25:43Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/printkub-hackathon-submission-2026-10-12",
+   "fork_url": "https://github.com/Blockchains/printkub-hackathon-submission-2026-10-12",
+   "source": "taforyou/printkub-hackathon-submission-2026-10-12",
+   "description": null,
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "PLpgSQL"
+   ],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "Payments",
+    "AI agents",
+    "Infra/Tooling",
+    "Identity/Privacy",
+    "Consumer"
+   ],
+   "license": null,
+   "last_commit": "2026-10-12T10:27:58Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": false,
+   "files": 66,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-10-12T10:28:16Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/prismon-server",
+   "fork_url": "https://github.com/Blockchains/prismon-server",
+   "source": "Luckyisrael/prismon-server",
+   "description": null,
+   "language": null,
+   "languages": [],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "DeFi",
+    "Payments",
+    "NFTs",
+    "Gaming",
+    "Infra/Tooling",
+    "Consumer"
+   ],
+   "license": null,
+   "last_commit": "2025-05-23T23:06:38Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": false,
+   "files": 0,
+   "builds": "unverified",
+   "fork_pushed_at": "2025-05-23T23:06:38Z",
    "readme_injection_flag": false
   }
  ]
