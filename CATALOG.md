@@ -4906,3 +4906,35 @@
 | [primeskillwagering](repos/primeskillwagering.md) | Gaming | Anchor | - | yes |
 | [printkub-hackathon-submission-2026-10-12](repos/printkub-hackathon-submission-2026-10-12.md) | Payments, AI agents, Infra/Tooling, Identity/Privacy, Consumer | - | - | no |
 | [prismon-server](repos/prismon-server.md) | DeFi, Payments, NFTs, Gaming, Infra/Tooling, Consumer | - | - | no |
+| [pritok](repos/pritok.md) | DeFi, Payments, AI agents, Infra/Tooling, Consumer | Anchor | - | yes |
+| [privacy-program](repos/privacy-program.md) | DeFi, Identity/Privacy | Anchor, Client-only (web3.js/kit) | - | yes |
+| [privacy-x-perps](repos/privacy-x-perps.md) | DeFi, Infra/Tooling, Identity/Privacy, Consumer | Anchor | - | yes |
+| [privacysafe-payments](repos/privacysafe-payments.md) | Payments, NFTs, AI agents, Social, Consumer | Client-only (web3.js/kit) | AGPL-3.0 | yes |
+| [privagent](repos/privagent.md) | AI agents, Infra/Tooling, Identity/Privacy, Consumer | - | - | no |
+| [private-payment-tiers-solana](repos/private-payment-tiers-solana.md) | Payments, Infra/Tooling, Identity/Privacy, Consumer | Client-only (web3.js/kit) | - | yes |
+| [private-payroll](repos/private-payroll.md) | Payments, Infra/Tooling, Identity/Privacy, Consumer | Client-only (web3.js/kit) | - | no |
+| [privatevote](repos/privatevote.md) | Other | Anchor | - | yes |
+| [privax](repos/privax.md) | Identity/Privacy | Anchor, Native (solana-program) | - | yes |
+| [privment](repos/privment.md) | Payments, NFTs, Identity/Privacy | Anchor, Client-only (web3.js/kit) | - | yes |
+| [probabl-solana](repos/probabl-solana.md) | DeFi, Infra/Tooling, Consumer | Anchor, Client-only (web3.js/kit) | - | yes |
+| [probasight](repos/probasight.md) | Infra/Tooling, Social, Consumer | Client-only (web3.js/kit) | - | yes |
+| [probe](repos/probe.md) | DeFi, Infra/Tooling, Social | Anchor | - | no |
+| [probe402-check](repos/probe402-check.md) | Payments, AI agents, Infra/Tooling | - | Apache-2.0 | yes |
+| [product](repos/product.md) | DeFi, DePIN | - | - | no |
+| [proekt](repos/proekt.md) | Infra/Tooling, Consumer | - | - | yes |
+| [program-roulette](repos/program-roulette.md) | DeFi, Gaming, Infra/Tooling, Consumer | Anchor, Client-only (web3.js/kit) | MIT | yes |
+| [programs](repos/programs.md) | DeFi, NFTs, Infra/Tooling, Social, DAO/Governance, Consumer | Anchor, Client-only (web3.js/kit) | Apache-2.0 | yes |
+| [programs-v1](repos/programs-v1.md) | DeFi, Infra/Tooling, Identity/Privacy | Anchor | - | no |
+| [project](repos/project.md) | Other | - | - | yes |
+| [project-1](repos/project-1.md) | NFTs, Identity/Privacy, Consumer | - | - | no |
+| [project-23-apr-21-47](repos/project-23-apr-21-47.md) | DeFi | Client-only (web3.js/kit) | - | no |
+| [project-aegis](repos/project-aegis.md) | AI agents, Infra/Tooling | - | - | yes |
+| [project-scout](repos/project-scout.md) | Other | Client-only (web3.js/kit) | - | no |
+| [projectKAIKA](repos/projectKAIKA.md) | Other | - | - | no |
+| [project_axs](repos/project_axs.md) | DePIN | - | - | yes |
+| [projectedenapp.github.io](repos/projectedenapp.github.io.md) | Other | - | - | no |
+| [proleaguegg-solana-contract](repos/proleaguegg-solana-contract.md) | Payments, Gaming, Infra/Tooling, Social, Consumer | Anchor, Client-only (web3.js/kit), Native (solana-program) | NOASSERTION | yes |
+| [promopay](repos/promopay.md) | Infra/Tooling | Anchor, Client-only (web3.js/kit) | MIT | yes |
+| [promptSOL](repos/promptSOL.md) | Payments, Social, Consumer | Client-only (web3.js/kit) | - | no |
+| [prompto](repos/prompto.md) | Other | Client-only (web3.js/kit) | - | no |
+| [promptquest](repos/promptquest.md) | NFTs, Gaming, AI agents, Infra/Tooling, Consumer | - | - | no |
