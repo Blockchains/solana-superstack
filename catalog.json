@@ -1,26 +1,26 @@
 {
- "generated": "2026-12-13T17:00:06Z",
- "count": 4936,
+ "generated": "2026-12-14T18:29:32Z",
+ "count": 4946,
  "by_category": {
-  "Consumer": 2186,
-  "Infra/Tooling": 2041,
-  "DeFi": 1795,
-  "Other": 1259,
-  "Payments": 973,
+  "Consumer": 2194,
+  "Infra/Tooling": 2045,
+  "DeFi": 1799,
+  "Other": 1260,
+  "Payments": 974,
   "AI agents": 817,
-  "Social": 710,
-  "Identity/Privacy": 610,
-  "NFTs": 556,
-  "Gaming": 345,
-  "DAO/Governance": 294,
+  "Social": 712,
+  "Identity/Privacy": 615,
+  "NFTs": 557,
+  "Gaming": 346,
+  "DAO/Governance": 296,
   "DePIN": 246
  },
  "by_framework": {
-  "none detected": 2227,
-  "Anchor": 1784,
-  "Client-only (web3.js/kit)": 1621,
-  "Native (solana-program)": 307,
-  "Pinocchio": 40,
+  "none detected": 2230,
+  "Anchor": 1791,
+  "Client-only (web3.js/kit)": 1625,
+  "Native (solana-program)": 308,
+  "Pinocchio": 41,
   "Poseidon": 23,
   "Bolt (MagicBlock)": 6,
   "Steel": 2,
@@ -160180,6 +160180,356 @@
    "files": 9,
    "builds": "unverified",
    "fork_pushed_at": "2026-10-08T09:52:47Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/proof-of-alpha",
+   "fork_url": "https://github.com/Blockchains/proof-of-alpha",
+   "source": "defaultrac/proof-of-alpha",
+   "description": null,
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "Rust",
+    "CSS",
+    "JavaScript",
+    "Java"
+   ],
+   "frameworks": [
+    "Anchor",
+    "Client-only (web3.js/kit)",
+    "Pinocchio"
+   ],
+   "program_ids": [
+    "9UfB3hWQzQCFg47qjXnTigK2QTSkzSrApx5Z1tq1KkFD",
+    "DkwFvvRSqAqADDVdnnkyDYhG7WqY6uC5htjbJeLYrtoU"
+   ],
+   "categories": [
+    "DeFi",
+    "Identity/Privacy",
+    "Consumer"
+   ],
+   "license": null,
+   "last_commit": "2026-10-05T15:36:50Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 2,
+   "has_package_json": true,
+   "files": 154,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-10-05T15:45:37Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/proof-of-anchor",
+   "fork_url": "https://github.com/Blockchains/proof-of-anchor",
+   "source": "emilbob/proof-of-anchor",
+   "description": "Zero-knowledge proof verification system combining Solana/Anchor, Noir ZK circuits, and React frontend for secure on-chain attestation",
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "Rust",
+    "Shell",
+    "CSS",
+    "Noir",
+    "JavaScript"
+   ],
+   "frameworks": [
+    "Anchor",
+    "Native (solana-program)"
+   ],
+   "program_ids": [
+    "4jGQ4kaxDsPJ57u1iN8gX1X7ngBji2Z8R8ERmcVp1BLW",
+    "Fg6PaFpoGXkYsidMpWTK6W2BeZ7FEfcYkg476zPFsLnS"
+   ],
+   "categories": [
+    "Social",
+    "DAO/Governance",
+    "Identity/Privacy",
+    "Consumer"
+   ],
+   "license": null,
+   "last_commit": "2026-11-01T07:12:22Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 7,
+   "has_package_json": false,
+   "files": 93,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-11-01T07:12:24Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/proof-of-build",
+   "fork_url": "https://github.com/Blockchains/proof-of-build",
+   "source": "bakhtiyararzimetov/proof-of-build",
+   "description": "Fair hackathons on Solana: prizes locked in a smart contract, daily on-chain proof of work from GitHub commits.",
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "Rust",
+    "CSS",
+    "Shell",
+    "JavaScript",
+    "HTML"
+   ],
+   "frameworks": [
+    "Anchor",
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [
+    "8GYmgRJ9iRNE9kmBf5HkAfMu23Fdh6ES8XvXMbNdYvJw"
+   ],
+   "categories": [
+    "DeFi",
+    "Infra/Tooling",
+    "Consumer"
+   ],
+   "license": "MIT",
+   "last_commit": "2026-10-02T14:35:27Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 2,
+   "has_package_json": true,
+   "files": 120,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-10-02T14:35:30Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/proof-of-engagement",
+   "fork_url": "https://github.com/Blockchains/proof-of-engagement",
+   "source": "chennethelius/proof-of-engagement",
+   "description": "2025 cypherpunk submission",
+   "language": null,
+   "languages": [
+    "Dart",
+    "C++",
+    "CMake",
+    "Rust",
+    "Shell",
+    "Ruby"
+   ],
+   "frameworks": [
+    "Anchor"
+   ],
+   "program_ids": [
+    "5cCUfaLSDyNMV21cYsMgBrvVfm8JVNTVzVWcFY2V7R8t",
+    "DGMwn7z9fqvaDVXy7tuiXcjvUT8T94Hz5VuTyYo2RPGn",
+    "metaqbxxUerdq28cj1RbAWkYQm3ybzjb6a8bt518x1s"
+   ],
+   "categories": [
+    "Infra/Tooling",
+    "Consumer"
+   ],
+   "license": "MIT",
+   "last_commit": "2025-10-31T06:15:21Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 1,
+   "has_package_json": false,
+   "files": 199,
+   "builds": "unverified",
+   "fork_pushed_at": "2025-10-31T06:15:24Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/proof-of-focus",
+   "fork_url": "https://github.com/Blockchains/proof-of-focus",
+   "source": "drmpaunovic/proof-of-focus",
+   "description": "Behavior-aware decision layer for crypto execution on Solana.",
+   "language": null,
+   "languages": [],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "Other"
+   ],
+   "license": null,
+   "last_commit": "2026-05-10T08:07:30Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": false,
+   "files": 1,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-05-10T08:07:30Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/proof-of-gameplay",
+   "fork_url": "https://github.com/Blockchains/proof-of-gameplay",
+   "source": "TUM-Blockchain-Club/proof-of-gameplay",
+   "description": null,
+   "language": null,
+   "languages": [
+    "Jupyter Notebook",
+    "Python",
+    "TypeScript",
+    "Swift",
+    "HTML",
+    "Dart"
+   ],
+   "frameworks": [
+    "Anchor"
+   ],
+   "program_ids": [
+    "31g5N1BzKGdSJZvHAERYVHLvHFcM7SKU5tsgeTgpTECp",
+    "58aRQ8LWqsrnxgWY77b6DZmT4pxWF17cazq9eG1eU7br"
+   ],
+   "categories": [
+    "Gaming"
+   ],
+   "license": null,
+   "last_commit": "2025-01-04T20:43:01Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 2,
+   "has_package_json": false,
+   "files": 333,
+   "builds": "unverified",
+   "fork_pushed_at": "2025-01-04T20:43:15Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/proof-of-good",
+   "fork_url": "https://github.com/Blockchains/proof-of-good",
+   "source": "madihasiddiqzafar/proof-of-good",
+   "description": null,
+   "language": null,
+   "languages": [
+    "HTML",
+    "JavaScript",
+    "CSS"
+   ],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "Infra/Tooling",
+    "Social",
+    "Identity/Privacy",
+    "Consumer"
+   ],
+   "license": null,
+   "last_commit": "2026-05-10T02:29:02Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": false,
+   "files": 17,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-05-10T02:29:03Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/proof-of-inference",
+   "fork_url": "https://github.com/Blockchains/proof-of-inference",
+   "source": "nyakiomaina/proof-of-inference",
+   "description": null,
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "Rust",
+    "JavaScript",
+    "CSS",
+    "HTML",
+    "Dockerfile"
+   ],
+   "frameworks": [
+    "Anchor",
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [
+    "5s7exNede5PNdwQYH6vguTGNV6K2iT5nQWo1SLrMGWgh",
+    "EFZ1VFf9ws338N9YktYuVQXB8ascEhQ3agtRvVE2rzKF",
+    "EqDLfkt6ZVyTo1ga3KtkFpV93qZFZZqQfpkZgMoDFcaj"
+   ],
+   "categories": [
+    "DeFi",
+    "Consumer"
+   ],
+   "license": null,
+   "last_commit": "2026-09-15T12:42:36Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 6,
+   "has_package_json": true,
+   "files": 76,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-09-15T12:43:19Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/proof-of-learn",
+   "fork_url": "https://github.com/Blockchains/proof-of-learn",
+   "source": "Mintmark-cc/proof-of-learn",
+   "description": "Proof of Learn is an on-chain credentialing protocol on Solana that lets education providers mint soulbound NFT certificates to verified graduates.",
+   "language": null,
+   "languages": [
+    "Rust",
+    "HTML",
+    "TypeScript"
+   ],
+   "frameworks": [
+    "Anchor",
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [
+    "2QHZW6hvTD8FrxtJF9gakY4uP9zY94UrJZE29aq6MgbP",
+    "CoREENxT6tW1HoK8ypY1SxRMZTcVPm7R94rH4PZNhX7d"
+   ],
+   "categories": [
+    "DeFi",
+    "Payments",
+    "NFTs",
+    "Infra/Tooling",
+    "Identity/Privacy",
+    "Consumer"
+   ],
+   "license": null,
+   "last_commit": "2026-05-10T14:06:30Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 2,
+   "has_package_json": true,
+   "files": 32,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-05-10T14:06:37Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/proof-of-skill",
+   "fork_url": "https://github.com/Blockchains/proof-of-skill",
+   "source": "singhrishikesh1/proof-of-skill",
+   "description": null,
+   "language": null,
+   "languages": [],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "DAO/Governance",
+    "Identity/Privacy",
+    "Consumer"
+   ],
+   "license": null,
+   "last_commit": "2026-06-01T18:49:59Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": false,
+   "files": 0,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-06-01T18:49:59Z",
    "readme_injection_flag": false
   }
  ]
