@@ -2690,7 +2690,7 @@
 | [backed-hl](repos/backed-hl.md) | DeFi, Infra/Tooling, Consumer | - | MIT | yes |
 | [backend](repos/backend.md) | Other | - | - | no |
 | [backend-core](repos/backend-core.md) | DeFi, Payments, Infra/Tooling | - | NOASSERTION | yes |
-| [backstage_commercials](repos/backstage_commercials.md) | AI agents, Infra/Tooling | - | - | no |
+| [backstage_commercials](repos/backstage_commercials.md) | AI agents, Infra/Tooling | - | - | yes |
 | [bacs-protocol](repos/bacs-protocol.md) | DeFi, DAO/Governance, Consumer | - | Apache-2.0 | yes |
 | [badge](repos/badge.md) | Other | Client-only (web3.js/kit) | - | no |
 | [bagwork-hackathon](repos/bagwork-hackathon.md) | Other | Client-only (web3.js/kit) | - | yes |
@@ -4948,3 +4948,11 @@
 | [proof-of-inference](repos/proof-of-inference.md) | DeFi, Consumer | Anchor, Client-only (web3.js/kit) | - | yes |
 | [proof-of-learn](repos/proof-of-learn.md) | DeFi, Payments, NFTs, Infra/Tooling, Identity/Privacy, Consumer | Anchor, Client-only (web3.js/kit) | - | yes |
 | [proof-of-skill](repos/proof-of-skill.md) | DAO/Governance, Identity/Privacy, Consumer | - | - | no |
+| [proof-of-vibe-chengdu](repos/proof-of-vibe-chengdu.md) | Infra/Tooling | Client-only (web3.js/kit) | MIT | yes |
+| [proof-pay](repos/proof-pay.md) | DeFi, Payments, Infra/Tooling, Identity/Privacy, Consumer | Anchor, Native (solana-program) | - | yes |
+| [proof-please](repos/proof-please.md) | AI agents, Infra/Tooling, Social, Consumer | Anchor, Client-only (web3.js/kit) | - | yes |
+| [proof_of_mind_next](repos/proof_of_mind_next.md) | Other | - | - | no |
+| [proofapi](repos/proofapi.md) | Infra/Tooling | Client-only (web3.js/kit) | MIT | yes |
+| [proofcert](repos/proofcert.md) | Infra/Tooling, Identity/Privacy | Anchor | MIT | yes |
+| [proofchain](repos/proofchain.md) | Other | - | - | no |
+| [proofdrop](repos/proofdrop.md) | Payments, Infra/Tooling, Consumer | Client-only (web3.js/kit), Native (solana-program) | MIT | yes |

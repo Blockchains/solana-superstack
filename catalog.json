@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-14T18:29:32Z",
- "count": 4946,
+ "generated": "2026-12-15T22:30:16Z",
+ "count": 4954,
  "by_category": {
-  "Consumer": 2194,
-  "Infra/Tooling": 2045,
-  "DeFi": 1799,
-  "Other": 1260,
-  "Payments": 974,
-  "AI agents": 817,
-  "Social": 712,
-  "Identity/Privacy": 615,
+  "Consumer": 2197,
+  "Infra/Tooling": 2051,
+  "DeFi": 1800,
+  "Other": 1262,
+  "Payments": 976,
+  "AI agents": 818,
+  "Social": 713,
+  "Identity/Privacy": 617,
   "NFTs": 557,
   "Gaming": 346,
   "DAO/Governance": 296,
   "DePIN": 246
  },
  "by_framework": {
-  "none detected": 2230,
-  "Anchor": 1791,
-  "Client-only (web3.js/kit)": 1625,
-  "Native (solana-program)": 308,
+  "none detected": 2232,
+  "Anchor": 1794,
+  "Client-only (web3.js/kit)": 1629,
+  "Native (solana-program)": 310,
   "Pinocchio": 41,
   "Poseidon": 23,
   "Bolt (MagicBlock)": 6,
@@ -2132,7 +2132,7 @@
    "fork_url": "https://github.com/Blockchains/AMR-Guardian",
    "source": "mwebidouglas08-netizen/AMR-Guardian",
    "description": null,
-   "language": null,
+   "language": "JavaScript",
    "languages": [
     "JavaScript",
     "CSS",
@@ -2144,7 +2144,7 @@
     "Social"
    ],
    "license": null,
-   "last_commit": "2026-05-13T11:36:31Z",
+   "last_commit": "2026-12-14T19:38:57Z",
    "stars_source": null,
    "has_tests": false,
    "has_anchor_toml": false,
@@ -2152,7 +2152,7 @@
    "has_package_json": true,
    "files": 52,
    "builds": "unverified",
-   "fork_pushed_at": "2026-09-22T20:41:16Z",
+   "fork_pushed_at": "2026-12-15T02:55:51Z",
    "readme_injection_flag": false
   },
   {
@@ -14200,7 +14200,7 @@
    "fork_url": "https://github.com/Blockchains/Colosseum",
    "source": "NovenGrid/Colosseum",
    "description": null,
-   "language": null,
+   "language": "TypeScript",
    "languages": [
     "TypeScript",
     "CSS",
@@ -14217,7 +14217,7 @@
     "DeFi"
    ],
    "license": null,
-   "last_commit": "2025-05-16T16:36:48Z",
+   "last_commit": "2026-12-14T20:31:49Z",
    "stars_source": null,
    "has_tests": false,
    "has_anchor_toml": true,
@@ -14225,7 +14225,7 @@
    "has_package_json": false,
    "files": 63,
    "builds": "unverified",
-   "fork_pushed_at": "2025-07-26T17:17:55Z",
+   "fork_pushed_at": "2026-12-15T02:55:52Z",
    "readme_injection_flag": false
   },
   {
@@ -86886,12 +86886,13 @@
    "fork_url": "https://github.com/Blockchains/backstage_commercials",
    "source": "aadityakumarsah/backstage_commercials",
    "description": "a framework for embedding personalized ads directly into the background of movies and TV shows. Instead of interrupting viewers with traditional ad breaks, it integrates Amazon-recommended products naturally into the scene itself. The framework can insert an AI-generated product into the background or replace an unused background object with a prod",
-   "language": null,
+   "language": "HTML",
    "languages": [
+    "HTML",
     "Python",
-    "JavaScript",
     "CSS",
-    "HTML"
+    "JavaScript",
+    "Shell"
    ],
    "frameworks": [],
    "program_ids": [],
@@ -86900,15 +86901,15 @@
     "Infra/Tooling"
    ],
    "license": null,
-   "last_commit": "2026-07-10T17:38:47Z",
+   "last_commit": "2026-12-15T20:12:47Z",
    "stars_source": null,
-   "has_tests": false,
+   "has_tests": true,
    "has_anchor_toml": false,
    "cargo_manifests": 0,
    "has_package_json": false,
-   "files": 48,
+   "files": 239,
    "builds": "unverified",
-   "fork_pushed_at": "2026-09-24T10:25:18Z",
+   "fork_pushed_at": "2026-12-15T20:12:49Z",
    "readme_injection_flag": false
   },
   {
@@ -96124,7 +96125,7 @@
    "fork_url": "https://github.com/Blockchains/chainlabv2",
    "source": "dmrdvn/chainlabv2",
    "description": "ChainLab Version v2",
-   "language": null,
+   "language": "TypeScript",
    "languages": [
     "TypeScript",
     "HTML",
@@ -96141,7 +96142,7 @@
     "Consumer"
    ],
    "license": null,
-   "last_commit": "2025-06-22T11:51:58Z",
+   "last_commit": "2026-12-15T01:57:52Z",
    "stars_source": null,
    "has_tests": false,
    "has_anchor_toml": false,
@@ -96149,7 +96150,7 @@
    "has_package_json": true,
    "files": 1339,
    "builds": "unverified",
-   "fork_pushed_at": "2025-12-12T23:38:02Z",
+   "fork_pushed_at": "2026-12-15T02:55:54Z",
    "readme_injection_flag": false
   },
   {
@@ -160530,6 +160531,268 @@
    "files": 0,
    "builds": "unverified",
    "fork_pushed_at": "2026-06-01T18:49:59Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/proof-of-vibe-chengdu",
+   "fork_url": "https://github.com/Blockchains/proof-of-vibe-chengdu",
+   "source": "CxyT-coder/proof-of-vibe-chengdu",
+   "description": "Solana Devnet \u6210\u90fd\u94fe\u4e0a\u7b7e\u5230 Demo\uff1aPhantom \u94b1\u5305\u3001Memo \u7559\u8a00\u548c\u53ef\u9a8c\u8bc1\u7b7e\u5230\u5899",
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "CSS",
+    "PowerShell",
+    "JavaScript"
+   ],
+   "frameworks": [
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [],
+   "categories": [
+    "Infra/Tooling"
+   ],
+   "license": "MIT",
+   "last_commit": "2026-10-07T08:20:21Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": true,
+   "files": 53,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-10-07T08:20:28Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/proof-pay",
+   "fork_url": "https://github.com/Blockchains/proof-pay",
+   "source": "Vivek23456/proof-pay",
+   "description": null,
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "Rust",
+    "CSS",
+    "JavaScript"
+   ],
+   "frameworks": [
+    "Anchor",
+    "Native (solana-program)"
+   ],
+   "program_ids": [
+    "ABSmAN3fhCdnEnAdRiKUWjpBwrZb2FZ41EYD3hnFN5xT",
+    "PayBhrjWjw4sCnu9Xuu8jWpj5G6Tuu1KEGkq8Z8Kye8"
+   ],
+   "categories": [
+    "DeFi",
+    "Payments",
+    "Infra/Tooling",
+    "Identity/Privacy",
+    "Consumer"
+   ],
+   "license": null,
+   "last_commit": "2026-05-13T04:42:29Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 3,
+   "has_package_json": false,
+   "files": 78,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-05-13T04:42:35Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/proof-please",
+   "fork_url": "https://github.com/Blockchains/proof-please",
+   "source": "alirabbani97/proof-please",
+   "description": "AI-verified, soulbound reputation infrastructure for creators on Solana.  A contributor submits creative work \u2014 code, art, music, 3D, writing, testing. An AI agent scores against a calibrated rubric. ",
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "Rust",
+    "CSS",
+    "JavaScript"
+   ],
+   "frameworks": [
+    "Anchor",
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [
+    "11111111111111111111111111111111",
+    "EvgHfdx5xyTNoPnaHwDtySdAtMUYGcMz9nwCiwMLi9sn"
+   ],
+   "categories": [
+    "AI agents",
+    "Infra/Tooling",
+    "Social",
+    "Consumer"
+   ],
+   "license": null,
+   "last_commit": "2026-05-12T07:11:21Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 2,
+   "has_package_json": true,
+   "files": 68,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-05-12T07:11:21Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/proof_of_mind_next",
+   "fork_url": "https://github.com/Blockchains/proof_of_mind_next",
+   "source": "Proof-Of-Mind/proof_of_mind_next",
+   "description": null,
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "CSS",
+    "JavaScript"
+   ],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "Other"
+   ],
+   "license": null,
+   "last_commit": "2024-04-09T02:00:46Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": true,
+   "files": 111,
+   "builds": "unverified",
+   "fork_pushed_at": "2024-04-09T05:13:58Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/proofapi",
+   "fork_url": "https://github.com/Blockchains/proofapi",
+   "source": "Kriazer078/proofapi",
+   "description": null,
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "HTML",
+    "CSS",
+    "Rust",
+    "JavaScript"
+   ],
+   "frameworks": [
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [
+    "5ffvduJkfxLgFiJEoZ9Pjq7oPVW1aKCgfqzmEto1FqjU"
+   ],
+   "categories": [
+    "Infra/Tooling"
+   ],
+   "license": "MIT",
+   "last_commit": "2026-10-11T11:43:15Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": true,
+   "files": 207,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-10-11T11:43:24Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/proofcert",
+   "fork_url": "https://github.com/Blockchains/proofcert",
+   "source": "proofcertsol/proofcert",
+   "description": "A decentralized, privacy-preserving credential registry that allows educational institutions to issue and verify tamper-proof certificates on Solana.",
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "Rust",
+    "CSS",
+    "JavaScript"
+   ],
+   "frameworks": [
+    "Anchor"
+   ],
+   "program_ids": [
+    "6Adp72HQ38UEmqbvyDT5xxMFumcbkMaacRsS2aiAML2N"
+   ],
+   "categories": [
+    "Infra/Tooling",
+    "Identity/Privacy"
+   ],
+   "license": "MIT",
+   "last_commit": "2026-05-10T05:46:44Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 2,
+   "has_package_json": true,
+   "files": 58,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-05-10T05:46:46Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/proofchain",
+   "fork_url": "https://github.com/Blockchains/proofchain",
+   "source": "monkeypries/proofchain",
+   "description": "Certificate verification app for the Solana hackathon",
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "CSS",
+    "JavaScript",
+    "HTML"
+   ],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "Other"
+   ],
+   "license": null,
+   "last_commit": "2026-05-11T17:46:43Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": true,
+   "files": 22,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-05-11T17:49:51Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/proofdrop",
+   "fork_url": "https://github.com/Blockchains/proofdrop",
+   "source": "talanham19-png/proofdrop",
+   "description": "Provably fair puzzle contests on Solana, with the puse in escrow. Devnet demo: test tokens with no cash alue.",
+   "language": null,
+   "languages": [],
+   "frameworks": [
+    "Client-only (web3.js/kit)",
+    "Native (solana-program)"
+   ],
+   "program_ids": [],
+   "categories": [
+    "Payments",
+    "Infra/Tooling",
+    "Consumer"
+   ],
+   "license": "MIT",
+   "last_commit": "2026-11-01T03:03:49Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": false,
+   "cargo_manifests": 1,
+   "has_package_json": true,
+   "files": 32,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-11-01T03:03:49Z",
    "readme_injection_flag": false
   }
  ]
