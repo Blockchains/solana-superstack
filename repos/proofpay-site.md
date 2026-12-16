@@ -3,7 +3,7 @@
 - Fork: [Blockchains/proofpay-site](https://github.com/Blockchains/proofpay-site)
 - Original: [biandersonargentino134-maker/proofpay-site](https://github.com/biandersonargentino134-maker/proofpay-site)
 - Description: 
-- Language: None (HTML, JavaScript, TypeScript, CSS, PLpgSQL)
+- Language: None ()
 - Frameworks: none detected
 - Program IDs: none found
 - Categories: Other

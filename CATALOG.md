@@ -3962,13 +3962,9 @@
 | [invoice-finance-marketplace](repos/invoice-finance-marketplace.md) | Other | Anchor | - | yes |
 | [invoiceflow](repos/invoiceflow.md) | DeFi, Payments, Infra/Tooling, Consumer | Anchor, Client-only (web3.js/kit) | - | yes |
 | [involink](repos/involink.md) | DeFi, Payments, Infra/Tooling, Consumer | Client-only (web3.js/kit) | - | no |
-| [ionic-api-client](repos/ionic-api-client.md) | Other | - | - | no |
 | [ip-onchain](repos/ip-onchain.md) | NFTs | - | - | yes |
-| [ipfps-worldsfair](repos/ipfps-worldsfair.md) | DeFi, Gaming, AI agents, Social | - | NOASSERTION | no |
 | [iq-git-cli](repos/iq-git-cli.md) | Infra/Tooling, Consumer | Client-only (web3.js/kit) | Apache-2.0 | yes |
 | [iqbalutomo-tizzle](repos/iqbalutomo-tizzle.md) | Other | - | - | no |
-| [iris-35](repos/iris-35.md) | Social | - | MIT | yes |
-| [iris-protocol](repos/iris-protocol.md) | DeFi, NFTs, Infra/Tooling, Social, Consumer | Anchor | NOASSERTION | yes |
 | [ironchain-protocol](repos/ironchain-protocol.md) | DePIN, Identity/Privacy, Consumer | - | Apache-2.0 | no |
 | [isabipay-escrow-web-app](repos/isabipay-escrow-web-app.md) | Infra/Tooling | - | - | yes |
 | [ismartbonus-colosseum](repos/ismartbonus-colosseum.md) | Payments, Consumer | - | - | no |
@@ -4956,3 +4952,12 @@
 | [proofcert](repos/proofcert.md) | Infra/Tooling, Identity/Privacy | Anchor | MIT | yes |
 | [proofchain](repos/proofchain.md) | Other | - | - | no |
 | [proofdrop](repos/proofdrop.md) | Payments, Infra/Tooling, Consumer | Client-only (web3.js/kit), Native (solana-program) | MIT | yes |
+| [proofforge](repos/proofforge.md) | Payments, AI agents, Infra/Tooling | Client-only (web3.js/kit) | MIT | no |
+| [proofhaus](repos/proofhaus.md) | DeFi, Infra/Tooling | - | - | yes |
+| [prooflink](repos/prooflink.md) | DeFi, Payments, AI agents, Infra/Tooling, Identity/Privacy, Consumer | Client-only (web3.js/kit) | MIT | no |
+| [proofmarket](repos/proofmarket.md) | AI agents, Infra/Tooling | Anchor | MIT | yes |
+| [proofmesh](repos/proofmesh.md) | Identity/Privacy | Anchor, Client-only (web3.js/kit) | - | yes |
+| [proofmesh-solana-guard](repos/proofmesh-solana-guard.md) | DeFi, AI agents, Infra/Tooling, DAO/Governance, Identity/Privacy, Consumer | Anchor | MIT | yes |
+| [proofofagent](repos/proofofagent.md) | AI agents, Infra/Tooling, Identity/Privacy | Native (solana-program) | - | no |
+| [proofpay](repos/proofpay.md) | Other | Anchor, Client-only (web3.js/kit) | - | yes |
+| [proofpay-site](repos/proofpay-site.md) | Other | - | - | no |

@@ -8,6 +8,6 @@
 - Program IDs: none found
 - Categories: AI agents, Infra/Tooling
 - License: none
-- Last commit: 2026-12-15T20:12:47Z
+- Last commit: 2026-12-16T02:12:09Z
 - Has tests: True
 - Builds: unverified (only modules/ are CI-verified)

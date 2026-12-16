@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-15T22:30:16Z",
- "count": 4954,
+ "generated": "2026-12-16T14:14:50Z",
+ "count": 4959,
  "by_category": {
-  "Consumer": 2197,
-  "Infra/Tooling": 2051,
-  "DeFi": 1800,
-  "Other": 1262,
-  "Payments": 976,
-  "AI agents": 818,
-  "Social": 713,
-  "Identity/Privacy": 617,
-  "NFTs": 557,
-  "Gaming": 346,
-  "DAO/Governance": 296,
+  "Consumer": 2198,
+  "Infra/Tooling": 2056,
+  "DeFi": 1801,
+  "Other": 1263,
+  "Payments": 978,
+  "AI agents": 822,
+  "Social": 710,
+  "Identity/Privacy": 621,
+  "NFTs": 556,
+  "Gaming": 345,
+  "DAO/Governance": 297,
   "DePIN": 246
  },
  "by_framework": {
-  "none detected": 2232,
-  "Anchor": 1794,
-  "Client-only (web3.js/kit)": 1629,
-  "Native (solana-program)": 310,
+  "none detected": 2231,
+  "Anchor": 1797,
+  "Client-only (web3.js/kit)": 1633,
+  "Native (solana-program)": 311,
   "Pinocchio": 41,
   "Poseidon": 23,
   "Bolt (MagicBlock)": 6,
@@ -86901,15 +86901,15 @@
     "Infra/Tooling"
    ],
    "license": null,
-   "last_commit": "2026-12-15T20:12:47Z",
+   "last_commit": "2026-12-16T02:12:09Z",
    "stars_source": null,
    "has_tests": true,
    "has_anchor_toml": false,
    "cargo_manifests": 0,
    "has_package_json": false,
-   "files": 239,
+   "files": 259,
    "builds": "unverified",
-   "fork_pushed_at": "2026-12-15T20:12:49Z",
+   "fork_pushed_at": "2026-12-16T02:12:11Z",
    "readme_injection_flag": false
   },
   {
@@ -128411,35 +128411,6 @@
    "readme_injection_flag": false
   },
   {
-   "fork": "Blockchains/ionic-api-client",
-   "fork_url": "https://github.com/Blockchains/ionic-api-client",
-   "source": "Pawel-608/ionic-api-client",
-   "description": null,
-   "language": null,
-   "languages": [
-    "TypeScript",
-    "CSS",
-    "JavaScript",
-    "Makefile"
-   ],
-   "frameworks": [],
-   "program_ids": [],
-   "categories": [
-    "Other"
-   ],
-   "license": null,
-   "last_commit": "2025-10-31T11:24:04Z",
-   "stars_source": null,
-   "has_tests": false,
-   "has_anchor_toml": false,
-   "cargo_manifests": 0,
-   "has_package_json": false,
-   "files": 58,
-   "builds": "unverified",
-   "fork_pushed_at": "2025-10-31T11:26:37Z",
-   "readme_injection_flag": false
-  },
-  {
    "fork": "Blockchains/ip-onchain",
    "fork_url": "https://github.com/Blockchains/ip-onchain",
    "source": "christex-foundation/ip-onchain",
@@ -128466,37 +128437,6 @@
    "files": 274,
    "builds": "unverified",
    "fork_pushed_at": "2024-11-12T13:05:44Z",
-   "readme_injection_flag": false
-  },
-  {
-   "fork": "Blockchains/ipfps-worldsfair",
-   "fork_url": "https://github.com/Blockchains/ipfps-worldsfair",
-   "source": "2907a/ipfps-worldsfair",
-   "description": "Public ",
-   "language": null,
-   "languages": [
-    "JavaScript",
-    "HTML",
-    "Python"
-   ],
-   "frameworks": [],
-   "program_ids": [],
-   "categories": [
-    "DeFi",
-    "Gaming",
-    "AI agents",
-    "Social"
-   ],
-   "license": "NOASSERTION",
-   "last_commit": "2026-10-13T12:55:47Z",
-   "stars_source": null,
-   "has_tests": false,
-   "has_anchor_toml": false,
-   "cargo_manifests": 0,
-   "has_package_json": false,
-   "files": 18,
-   "builds": "unverified",
-   "fork_pushed_at": "2026-10-13T12:55:50Z",
    "readme_injection_flag": false
   },
   {
@@ -128550,74 +128490,6 @@
    "files": 2,
    "builds": "unverified",
    "fork_pushed_at": "2026-05-11T16:25:35Z",
-   "readme_injection_flag": false
-  },
-  {
-   "fork": "Blockchains/iris-35",
-   "fork_url": "https://github.com/Blockchains/iris-35",
-   "source": "elghaly-dev/iris-35",
-   "description": "35 IRIS standalone desk \u2014 iris-35.elghaly.dev",
-   "language": null,
-   "languages": [
-    "JavaScript",
-    "HTML",
-    "CSS",
-    "Python"
-   ],
-   "frameworks": [],
-   "program_ids": [],
-   "categories": [
-    "Social"
-   ],
-   "license": "MIT",
-   "last_commit": "2026-10-17T13:43:02Z",
-   "stars_source": null,
-   "has_tests": true,
-   "has_anchor_toml": false,
-   "cargo_manifests": 0,
-   "has_package_json": true,
-   "files": 63,
-   "builds": "unverified",
-   "fork_pushed_at": "2026-10-17T13:43:03Z",
-   "readme_injection_flag": false
-  },
-  {
-   "fork": "Blockchains/iris-protocol",
-   "fork_url": "https://github.com/Blockchains/iris-protocol",
-   "source": "dev-enoch/iris-protocol",
-   "description": "IRIS is a decentralized, non-custodial AI protocol designed to assess portfolio risk, score tokens and wallets, and automatically protect digital assets using real-time on-chain signals.",
-   "language": null,
-   "languages": [
-    "TypeScript",
-    "Python",
-    "Rust",
-    "CSS",
-    "PowerShell",
-    "Dockerfile"
-   ],
-   "frameworks": [
-    "Anchor"
-   ],
-   "program_ids": [
-    "ECDThuwStZ4a1ksQE2C9wakVoa4RYtBp5e7YAXsTJCHN"
-   ],
-   "categories": [
-    "DeFi",
-    "NFTs",
-    "Infra/Tooling",
-    "Social",
-    "Consumer"
-   ],
-   "license": "NOASSERTION",
-   "last_commit": "2026-03-06T23:15:39Z",
-   "stars_source": null,
-   "has_tests": true,
-   "has_anchor_toml": true,
-   "cargo_manifests": 2,
-   "has_package_json": false,
-   "files": 266,
-   "builds": "unverified",
-   "fork_pushed_at": "2026-03-06T23:15:53Z",
    "readme_injection_flag": false
   },
   {
@@ -160793,6 +160665,304 @@
    "files": 32,
    "builds": "unverified",
    "fork_pushed_at": "2026-11-01T03:03:49Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/proofforge",
+   "fork_url": "https://github.com/Blockchains/proofforge",
+   "source": "dl88jing/proofforge",
+   "description": "ProofForge \u2014 Colosseum Crypto World's Fair (Solana agent-spend proofs)",
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "CSS",
+    "JavaScript"
+   ],
+   "frameworks": [
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [],
+   "categories": [
+    "Payments",
+    "AI agents",
+    "Infra/Tooling"
+   ],
+   "license": "MIT",
+   "last_commit": "2026-10-06T07:38:07Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": true,
+   "files": 91,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-10-06T07:38:09Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/proofhaus",
+   "fork_url": "https://github.com/Blockchains/proofhaus",
+   "source": "Proofhaus/proofhaus",
+   "description": null,
+   "language": null,
+   "languages": [
+    "Solidity",
+    "TypeScript",
+    "CSS",
+    "Python",
+    "JavaScript"
+   ],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "DeFi",
+    "Infra/Tooling"
+   ],
+   "license": null,
+   "last_commit": "2026-10-12T09:19:51Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": true,
+   "files": 181,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-10-12T09:19:56Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/prooflink",
+   "fork_url": "https://github.com/Blockchains/prooflink",
+   "source": "ToyeshC/prooflink",
+   "description": "Chainlink for talent. Verify developer skills on-chain. $0.01/query via x402. Built with Solana SAS + pay.sh",
+   "language": null,
+   "languages": [
+    "HTML",
+    "TypeScript",
+    "Dockerfile"
+   ],
+   "frameworks": [
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [],
+   "categories": [
+    "DeFi",
+    "Payments",
+    "AI agents",
+    "Infra/Tooling",
+    "Identity/Privacy",
+    "Consumer"
+   ],
+   "license": "MIT",
+   "last_commit": "2026-05-11T23:40:35Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": true,
+   "files": 29,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-05-11T23:40:36Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/proofmarket",
+   "fork_url": "https://github.com/Blockchains/proofmarket",
+   "source": "shoripanda/proofmarket",
+   "description": "ProofMarket \u2014 ask a person for whatever your AI agent cannot do itself, and get the answer back with proof on Solana.",
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "Rust",
+    "CSS",
+    "PLpgSQL",
+    "JavaScript",
+    "Shell"
+   ],
+   "frameworks": [
+    "Anchor"
+   ],
+   "program_ids": [
+    "A9frCat4fv1rKRKF4sAg6WT8LaUwm4CvJ1JZb81kgC2s"
+   ],
+   "categories": [
+    "AI agents",
+    "Infra/Tooling"
+   ],
+   "license": "MIT",
+   "last_commit": "2026-11-02T15:59:29Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 2,
+   "has_package_json": true,
+   "files": 658,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-11-02T15:59:30Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/proofmesh",
+   "fork_url": "https://github.com/Blockchains/proofmesh",
+   "source": "Vijayalakshmi2608/proofmesh",
+   "description": "Outcome-bound work verification and settlement platform for Solana/Web3 teams. \u00b7 Built with Manus",
+   "language": null,
+   "languages": [
+    "Makefile",
+    "TypeScript",
+    "JavaScript",
+    "Rust",
+    "DTrace",
+    "CSS"
+   ],
+   "frameworks": [
+    "Anchor",
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [
+    "4wBqpZM9xaSheZzJSMawUKKwhdpChKbZ5eu5ky4Vigw"
+   ],
+   "categories": [
+    "Identity/Privacy"
+   ],
+   "license": null,
+   "last_commit": "2026-10-14T16:58:58Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 1,
+   "has_package_json": true,
+   "files": 2054,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-10-14T16:58:59Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/proofmesh-solana-guard",
+   "fork_url": "https://github.com/Blockchains/proofmesh-solana-guard",
+   "source": "Vetassikc/proofmesh-solana-guard",
+   "description": "Open-source Solana trust permits for guarded agent and DAO treasury payouts.",
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "CSS",
+    "Rust",
+    "HTML"
+   ],
+   "frameworks": [
+    "Anchor"
+   ],
+   "program_ids": [
+    "5LUyS5ZN4F4qK8xQy2RnABcoKAFFo4VuApLGKzyF4xjk"
+   ],
+   "categories": [
+    "DeFi",
+    "AI agents",
+    "Infra/Tooling",
+    "DAO/Governance",
+    "Identity/Privacy",
+    "Consumer"
+   ],
+   "license": "MIT",
+   "last_commit": "2026-08-17T17:52:13Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 2,
+   "has_package_json": true,
+   "files": 76,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-10-23T03:58:07Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/proofofagent",
+   "fork_url": "https://github.com/Blockchains/proofofagent",
+   "source": "GoldenFishe/proofofagent",
+   "description": null,
+   "language": null,
+   "languages": [
+    "Python",
+    "Rust",
+    "Shell"
+   ],
+   "frameworks": [
+    "Native (solana-program)"
+   ],
+   "program_ids": [],
+   "categories": [
+    "AI agents",
+    "Infra/Tooling",
+    "Identity/Privacy"
+   ],
+   "license": null,
+   "last_commit": "2026-09-22T15:34:39Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 2,
+   "has_package_json": false,
+   "files": 31,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-09-22T15:34:43Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/proofpay",
+   "fork_url": "https://github.com/Blockchains/proofpay",
+   "source": "Waleed-Ilyas/proofpay",
+   "description": null,
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "Rust",
+    "CSS",
+    "JavaScript"
+   ],
+   "frameworks": [
+    "Anchor",
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [
+    "DGXKWH8owsS4QcnbB8jY4Lzw69gHLpHnX3NuRLCwHe3k"
+   ],
+   "categories": [
+    "Other"
+   ],
+   "license": null,
+   "last_commit": "2026-10-09T07:20:49Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 2,
+   "has_package_json": true,
+   "files": 84,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-10-09T07:20:50Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/proofpay-site",
+   "fork_url": "https://github.com/Blockchains/proofpay-site",
+   "source": "biandersonargentino134-maker/proofpay-site",
+   "description": null,
+   "language": null,
+   "languages": [],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "Other"
+   ],
+   "license": null,
+   "last_commit": "2026-10-13T11:28:42Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": false,
+   "files": 57,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-10-13T11:28:43Z",
    "readme_injection_flag": false
   }
  ]
