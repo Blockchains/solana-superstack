@@ -3962,9 +3962,13 @@
 | [invoice-finance-marketplace](repos/invoice-finance-marketplace.md) | Other | Anchor | - | yes |
 | [invoiceflow](repos/invoiceflow.md) | DeFi, Payments, Infra/Tooling, Consumer | Anchor, Client-only (web3.js/kit) | - | yes |
 | [involink](repos/involink.md) | DeFi, Payments, Infra/Tooling, Consumer | Client-only (web3.js/kit) | - | no |
+| [ionic-api-client](repos/ionic-api-client.md) | Other | - | - | no |
 | [ip-onchain](repos/ip-onchain.md) | NFTs | - | - | yes |
+| [ipfps-worldsfair](repos/ipfps-worldsfair.md) | DeFi, Gaming, AI agents, Social | - | NOASSERTION | no |
 | [iq-git-cli](repos/iq-git-cli.md) | Infra/Tooling, Consumer | Client-only (web3.js/kit) | Apache-2.0 | yes |
 | [iqbalutomo-tizzle](repos/iqbalutomo-tizzle.md) | Other | - | - | no |
+| [iris-35](repos/iris-35.md) | Social | - | MIT | yes |
+| [iris-protocol](repos/iris-protocol.md) | DeFi, NFTs, Infra/Tooling, Social, Consumer | Anchor | NOASSERTION | yes |
 | [ironchain-protocol](repos/ironchain-protocol.md) | DePIN, Identity/Privacy, Consumer | - | Apache-2.0 | no |
 | [isabipay-escrow-web-app](repos/isabipay-escrow-web-app.md) | Infra/Tooling | - | - | yes |
 | [ismartbonus-colosseum](repos/ismartbonus-colosseum.md) | Payments, Consumer | - | - | no |
@@ -4961,3 +4965,8 @@
 | [proofofagent](repos/proofofagent.md) | AI agents, Infra/Tooling, Identity/Privacy | Native (solana-program) | - | no |
 | [proofpay](repos/proofpay.md) | Other | Anchor, Client-only (web3.js/kit) | - | yes |
 | [proofpay-site](repos/proofpay-site.md) | Other | - | - | no |
+| [proofrail](repos/proofrail.md) | DeFi, AI agents, Infra/Tooling | Client-only (web3.js/kit) | MIT | yes |
+| [prooftrade](repos/prooftrade.md) | Other | Client-only (web3.js/kit) | - | no |
+| [proofwork](repos/proofwork.md) | Payments, NFTs, Consumer | Anchor | - | yes |
+| [propchange](repos/propchange.md) | Other | - | - | no |
+| [property_collesium](repos/property_collesium.md) | Other | - | - | no |

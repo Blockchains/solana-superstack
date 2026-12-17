@@ -1,24 +1,24 @@
 {
- "generated": "2026-12-16T14:14:50Z",
- "count": 4959,
+ "generated": "2026-12-17T09:25:06Z",
+ "count": 4968,
  "by_category": {
-  "Consumer": 2198,
-  "Infra/Tooling": 2056,
-  "DeFi": 1801,
-  "Other": 1263,
-  "Payments": 978,
-  "AI agents": 822,
-  "Social": 710,
+  "Consumer": 2200,
+  "Infra/Tooling": 2058,
+  "DeFi": 1804,
+  "Other": 1267,
+  "Payments": 979,
+  "AI agents": 824,
+  "Social": 713,
   "Identity/Privacy": 621,
-  "NFTs": 556,
-  "Gaming": 345,
+  "NFTs": 558,
+  "Gaming": 346,
   "DAO/Governance": 297,
   "DePIN": 246
  },
  "by_framework": {
-  "none detected": 2231,
-  "Anchor": 1797,
-  "Client-only (web3.js/kit)": 1633,
+  "none detected": 2236,
+  "Anchor": 1799,
+  "Client-only (web3.js/kit)": 1635,
   "Native (solana-program)": 311,
   "Pinocchio": 41,
   "Poseidon": 23,
@@ -128411,6 +128411,35 @@
    "readme_injection_flag": false
   },
   {
+   "fork": "Blockchains/ionic-api-client",
+   "fork_url": "https://github.com/Blockchains/ionic-api-client",
+   "source": "Pawel-608/ionic-api-client",
+   "description": null,
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "CSS",
+    "JavaScript",
+    "Makefile"
+   ],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "Other"
+   ],
+   "license": null,
+   "last_commit": "2025-10-31T11:24:04Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": false,
+   "files": 58,
+   "builds": "unverified",
+   "fork_pushed_at": "2025-10-31T11:26:37Z",
+   "readme_injection_flag": false
+  },
+  {
    "fork": "Blockchains/ip-onchain",
    "fork_url": "https://github.com/Blockchains/ip-onchain",
    "source": "christex-foundation/ip-onchain",
@@ -128437,6 +128466,37 @@
    "files": 274,
    "builds": "unverified",
    "fork_pushed_at": "2024-11-12T13:05:44Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/ipfps-worldsfair",
+   "fork_url": "https://github.com/Blockchains/ipfps-worldsfair",
+   "source": "2907a/ipfps-worldsfair",
+   "description": "Public ",
+   "language": null,
+   "languages": [
+    "JavaScript",
+    "HTML",
+    "Python"
+   ],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "DeFi",
+    "Gaming",
+    "AI agents",
+    "Social"
+   ],
+   "license": "NOASSERTION",
+   "last_commit": "2026-10-13T12:55:47Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": false,
+   "files": 18,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-10-13T12:55:50Z",
    "readme_injection_flag": false
   },
   {
@@ -128490,6 +128550,74 @@
    "files": 2,
    "builds": "unverified",
    "fork_pushed_at": "2026-05-11T16:25:35Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/iris-35",
+   "fork_url": "https://github.com/Blockchains/iris-35",
+   "source": "elghaly-dev/iris-35",
+   "description": "35 IRIS standalone desk \u2014 iris-35.elghaly.dev",
+   "language": null,
+   "languages": [
+    "JavaScript",
+    "HTML",
+    "CSS",
+    "Python"
+   ],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "Social"
+   ],
+   "license": "MIT",
+   "last_commit": "2026-10-17T13:43:02Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": true,
+   "files": 63,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-10-17T13:43:03Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/iris-protocol",
+   "fork_url": "https://github.com/Blockchains/iris-protocol",
+   "source": "dev-enoch/iris-protocol",
+   "description": "IRIS is a decentralized, non-custodial AI protocol designed to assess portfolio risk, score tokens and wallets, and automatically protect digital assets using real-time on-chain signals.",
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "Python",
+    "Rust",
+    "CSS",
+    "PowerShell",
+    "Dockerfile"
+   ],
+   "frameworks": [
+    "Anchor"
+   ],
+   "program_ids": [
+    "ECDThuwStZ4a1ksQE2C9wakVoa4RYtBp5e7YAXsTJCHN"
+   ],
+   "categories": [
+    "DeFi",
+    "NFTs",
+    "Infra/Tooling",
+    "Social",
+    "Consumer"
+   ],
+   "license": "NOASSERTION",
+   "last_commit": "2026-03-06T23:15:39Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 2,
+   "has_package_json": false,
+   "files": 266,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-03-06T23:15:53Z",
    "readme_injection_flag": false
   },
   {
@@ -160963,6 +161091,154 @@
    "files": 57,
    "builds": "unverified",
    "fork_pushed_at": "2026-10-13T11:28:43Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/proofrail",
+   "fork_url": "https://github.com/Blockchains/proofrail",
+   "source": "kaulastudies/proofrail",
+   "description": null,
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "Python",
+    "JavaScript",
+    "PowerShell"
+   ],
+   "frameworks": [
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [],
+   "categories": [
+    "DeFi",
+    "AI agents",
+    "Infra/Tooling"
+   ],
+   "license": "MIT",
+   "last_commit": "2026-09-27T15:28:42Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": true,
+   "files": 77,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-09-27T15:28:42Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/prooftrade",
+   "fork_url": "https://github.com/Blockchains/prooftrade",
+   "source": "creativedev47/prooftrade",
+   "description": null,
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "CSS",
+    "HTML",
+    "JavaScript"
+   ],
+   "frameworks": [
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [],
+   "categories": [
+    "Other"
+   ],
+   "license": null,
+   "last_commit": "2025-11-01T06:58:38Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": true,
+   "files": 98,
+   "builds": "unverified",
+   "fork_pushed_at": "2025-11-01T06:58:45Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/proofwork",
+   "fork_url": "https://github.com/Blockchains/proofwork",
+   "source": "ItsKrampus/proofwork",
+   "description": null,
+   "language": null,
+   "languages": [
+    "JavaScript",
+    "CSS",
+    "Rust",
+    "TypeScript",
+    "HTML"
+   ],
+   "frameworks": [
+    "Anchor"
+   ],
+   "program_ids": [
+    "E9jCj4PbqrAjgJozagmhuXBaLWyzXmwVqTZxpkEGJu4p"
+   ],
+   "categories": [
+    "Payments",
+    "NFTs",
+    "Consumer"
+   ],
+   "license": null,
+   "last_commit": "2026-05-09T16:05:06Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 2,
+   "has_package_json": true,
+   "files": 69,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-05-09T16:05:15Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/propchange",
+   "fork_url": "https://github.com/Blockchains/propchange",
+   "source": "dimitrijnemesh/propchange",
+   "description": null,
+   "language": null,
+   "languages": [],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "Other"
+   ],
+   "license": null,
+   "last_commit": "2026-10-05T21:25:07Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": false,
+   "files": 1,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-10-05T21:25:07Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/property_collesium",
+   "fork_url": "https://github.com/Blockchains/property_collesium",
+   "source": "adityajha77/property_collesium",
+   "description": "TokenEstate is a decentralized Web3 real estate platform that enables users to buy property-backed tokens, list properties seamlessly, and connect multiple wallets for secure transactions.",
+   "language": null,
+   "languages": [],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "Other"
+   ],
+   "license": null,
+   "last_commit": "2025-10-29T19:46:33Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": false,
+   "files": 0,
+   "builds": "unverified",
+   "fork_pushed_at": "2025-10-29T19:46:37Z",
    "readme_injection_flag": false
   }
  ]
