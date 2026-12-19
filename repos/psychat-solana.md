@@ -3,7 +3,7 @@
 - Fork: [Blockchains/psychat-solana](https://github.com/Blockchains/psychat-solana)
 - Original: [gerryalvrz/psychat-solana](https://github.com/gerryalvrz/psychat-solana)
 - Description: Psychat is an AI-Human Hybrid Mental Healthcare and Infrastructure
-- Language: None (Makefile, TypeScript, CSS, JavaScript, Shell, Rust)
+- Language: None ()
 - Frameworks: Anchor, Client-only (web3.js/kit)
 - Program IDs: `DK9t6EFKWMZr1FwQxuuXwRe2GJ75MuqQ7qdeqKYiqCA6`
 - Categories: DeFi, NFTs, AI agents, Infra/Tooling, Social, Identity/Privacy, Consumer

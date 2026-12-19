@@ -1,25 +1,25 @@
 {
- "generated": "2026-12-18T09:02:25Z",
- "count": 4973,
+ "generated": "2026-12-19T08:46:17Z",
+ "count": 4978,
  "by_category": {
-  "Consumer": 2204,
-  "Infra/Tooling": 2060,
-  "DeFi": 1808,
-  "Other": 1267,
+  "Consumer": 2205,
+  "Infra/Tooling": 2061,
+  "DeFi": 1810,
+  "Other": 1270,
   "Payments": 979,
-  "AI agents": 824,
-  "Social": 714,
-  "Identity/Privacy": 623,
-  "NFTs": 559,
+  "AI agents": 825,
+  "Social": 715,
+  "Identity/Privacy": 624,
+  "NFTs": 560,
   "Gaming": 346,
   "DAO/Governance": 298,
   "DePIN": 246
  },
  "by_framework": {
-  "none detected": 2238,
-  "Anchor": 1802,
-  "Client-only (web3.js/kit)": 1636,
-  "Native (solana-program)": 311,
+  "none detected": 2239,
+  "Anchor": 1805,
+  "Client-only (web3.js/kit)": 1638,
+  "Native (solana-program)": 312,
   "Pinocchio": 42,
   "Poseidon": 24,
   "Bolt (MagicBlock)": 6,
@@ -161397,6 +161397,163 @@
    "files": 296,
    "builds": "unverified",
    "fork_pushed_at": "2026-05-12T02:27:43Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/proven",
+   "fork_url": "https://github.com/Blockchains/proven",
+   "source": "notcodesid/proven",
+   "description": "landing page of the lockin app",
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "CSS",
+    "JavaScript"
+   ],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "Other"
+   ],
+   "license": null,
+   "last_commit": "2026-06-22T15:01:48Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": true,
+   "files": 42,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-06-26T17:30:13Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/provenance-machine",
+   "fork_url": "https://github.com/Blockchains/provenance-machine",
+   "source": "axaxayacatl/provenance-machine",
+   "description": "Cryptographic provenance infrastructure for the Crypto World\u2019s Fair by Colosseum. Provenance Machine lets researchers, developers, and organizations create verifiable records for digital artifacts without putting the underlying files on-chain. Solo-engineered for 2026 submission.",
+   "language": null,
+   "languages": [
+    "HTML",
+    "Rust"
+   ],
+   "frameworks": [
+    "Anchor"
+   ],
+   "program_ids": [
+    "ProveNance11111111111111111111111111111111"
+   ],
+   "categories": [
+    "Other"
+   ],
+   "license": null,
+   "last_commit": "2026-10-06T20:44:15Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": true,
+   "cargo_manifests": 2,
+   "has_package_json": false,
+   "files": 15,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-10-06T20:44:15Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/psol_staking",
+   "fork_url": "https://github.com/Blockchains/psol_staking",
+   "source": "tancehao/psol_staking",
+   "description": "A solana contract enable users stake stsol for psol",
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "Rust"
+   ],
+   "frameworks": [
+    "Anchor",
+    "Native (solana-program)"
+   ],
+   "program_ids": [
+    "63rQ9E1dCQrfAA5AQfNMtbYHF3mU29K3Vc3SuwQ1uMYz"
+   ],
+   "categories": [
+    "DeFi"
+   ],
+   "license": null,
+   "last_commit": "2024-04-08T01:33:07Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 1,
+   "has_package_json": false,
+   "files": 7,
+   "builds": "unverified",
+   "fork_pushed_at": "2024-04-08T01:33:10Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/psyber",
+   "fork_url": "https://github.com/Blockchains/psyber",
+   "source": "PsyberHQ/psyber",
+   "description": "Psyber is a telehealth platform built on the Solana Blockchain Technology to help ease stress, anxiety and depression among users.",
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "Python",
+    "CSS",
+    "JavaScript"
+   ],
+   "frameworks": [
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [],
+   "categories": [
+    "Other"
+   ],
+   "license": null,
+   "last_commit": "2025-10-16T19:41:24Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": true,
+   "files": 181,
+   "builds": "unverified",
+   "fork_pushed_at": "2025-10-16T19:41:30Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/psychat-solana",
+   "fork_url": "https://github.com/Blockchains/psychat-solana",
+   "source": "gerryalvrz/psychat-solana",
+   "description": "Psychat is an AI-Human Hybrid Mental Healthcare and Infrastructure",
+   "language": null,
+   "languages": [],
+   "frameworks": [
+    "Anchor",
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [
+    "DK9t6EFKWMZr1FwQxuuXwRe2GJ75MuqQ7qdeqKYiqCA6"
+   ],
+   "categories": [
+    "DeFi",
+    "NFTs",
+    "AI agents",
+    "Infra/Tooling",
+    "Social",
+    "Identity/Privacy",
+    "Consumer"
+   ],
+   "license": null,
+   "last_commit": "2026-03-03T17:47:22Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": true,
+   "cargo_manifests": 3,
+   "has_package_json": true,
+   "files": 6206,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-03-03T17:47:55Z",
    "readme_injection_flag": false
   }
  ]

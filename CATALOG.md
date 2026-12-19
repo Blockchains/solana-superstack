@@ -4975,3 +4975,8 @@
 | [protean](repos/protean.md) | DeFi, NFTs, Social, DAO/Governance, Consumer | - | - | no |
 | [protocol-sol](repos/protocol-sol.md) | DeFi, Infra/Tooling, Consumer | Anchor, Client-only (web3.js/kit) | - | yes |
 | [prova-v1](repos/prova-v1.md) | DeFi, Infra/Tooling, Identity/Privacy, Consumer | Anchor, Poseidon | - | yes |
+| [proven](repos/proven.md) | Other | - | - | no |
+| [provenance-machine](repos/provenance-machine.md) | Other | Anchor | - | no |
+| [psol_staking](repos/psol_staking.md) | DeFi | Anchor, Native (solana-program) | - | no |
+| [psyber](repos/psyber.md) | Other | Client-only (web3.js/kit) | - | yes |
+| [psychat-solana](repos/psychat-solana.md) | DeFi, NFTs, AI agents, Infra/Tooling, Social, Identity/Privacy, Consumer | Anchor, Client-only (web3.js/kit) | - | no |
