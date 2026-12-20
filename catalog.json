@@ -1,23 +1,23 @@
 {
- "generated": "2026-12-19T08:46:17Z",
- "count": 4978,
+ "generated": "2026-12-20T09:02:03Z",
+ "count": 4982,
  "by_category": {
-  "Consumer": 2205,
-  "Infra/Tooling": 2061,
-  "DeFi": 1810,
-  "Other": 1270,
-  "Payments": 979,
-  "AI agents": 825,
+  "Consumer": 2207,
+  "Infra/Tooling": 2062,
+  "DeFi": 1812,
+  "Other": 1272,
+  "Payments": 980,
+  "AI agents": 826,
   "Social": 715,
-  "Identity/Privacy": 624,
+  "Identity/Privacy": 625,
   "NFTs": 560,
   "Gaming": 346,
   "DAO/Governance": 298,
-  "DePIN": 246
+  "DePIN": 247
  },
  "by_framework": {
-  "none detected": 2239,
-  "Anchor": 1805,
+  "none detected": 2242,
+  "Anchor": 1806,
   "Client-only (web3.js/kit)": 1638,
   "Native (solana-program)": 312,
   "Pinocchio": 42,
@@ -161554,6 +161554,132 @@
    "files": 6206,
    "builds": "unverified",
    "fork_pushed_at": "2026-03-03T17:47:55Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/public",
+   "fork_url": "https://github.com/Blockchains/public",
+   "source": "prospectors/public",
+   "description": "Public issue tracker",
+   "language": null,
+   "languages": [],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "Other"
+   ],
+   "license": null,
+   "last_commit": "2019-06-22T07:38:34Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": false,
+   "files": 1,
+   "builds": "unverified",
+   "fork_pushed_at": "2019-06-22T07:38:34Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/public-scope",
+   "fork_url": "https://github.com/Blockchains/public-scope",
+   "source": "carnot-zk/public-scope",
+   "description": null,
+   "language": null,
+   "languages": [
+    "Rust",
+    "TypeScript",
+    "Dockerfile"
+   ],
+   "frameworks": [
+    "Anchor"
+   ],
+   "program_ids": [
+    "7gEEhnpAqFNKKqYWejqbxfVy58RNwtTXED2c7yEsgjJH",
+    "Aw5cs27PQXAeLqyZpTeHdmPXWyzvEWfWc7LkPBznSHCL",
+    "carCrmy6qN8tRgvUp9v6JrfUuxroGrKdndUdwMMNumS",
+    "cartX31ocscytAK988e5h1xAMAeNXt6zqdgeyr3pZ3U"
+   ],
+   "categories": [
+    "Other"
+   ],
+   "license": null,
+   "last_commit": "2026-05-11T18:04:00Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 7,
+   "has_package_json": false,
+   "files": 129,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-06-01T18:06:46Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/pulse-launchlens",
+   "fork_url": "https://github.com/Blockchains/pulse-launchlens",
+   "source": "chapaevv123/pulse-launchlens",
+   "description": "Read-only Robinhood Chain launch intelligence: provenance, market state, executability, and explainable decisions.",
+   "language": null,
+   "languages": [
+    "Python",
+    "JavaScript",
+    "HTML",
+    "CSS"
+   ],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "DeFi",
+    "Identity/Privacy",
+    "Consumer"
+   ],
+   "license": "MIT",
+   "last_commit": "2026-10-05T05:36:02Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": true,
+   "files": 36,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-10-05T05:45:23Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/pulse-operator",
+   "fork_url": "https://github.com/Blockchains/pulse-operator",
+   "source": "vincent-lxc/pulse-operator",
+   "description": "Pulse Operator: on-chain USDC policy vault + agent operator on Arc (Tameion Agents Hackathon, Canteen x Circle)",
+   "language": null,
+   "languages": [
+    "Solidity",
+    "Go",
+    "Python",
+    "HTML",
+    "CSS",
+    "Shell"
+   ],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "DeFi",
+    "Payments",
+    "DePIN",
+    "AI agents",
+    "Infra/Tooling",
+    "Consumer"
+   ],
+   "license": "MIT",
+   "last_commit": "2026-10-09T06:05:22Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": false,
+   "files": 265,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-10-09T06:05:22Z",
    "readme_injection_flag": false
   }
  ]

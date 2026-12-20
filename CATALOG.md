@@ -4980,3 +4980,7 @@
 | [psol_staking](repos/psol_staking.md) | DeFi | Anchor, Native (solana-program) | - | no |
 | [psyber](repos/psyber.md) | Other | Client-only (web3.js/kit) | - | yes |
 | [psychat-solana](repos/psychat-solana.md) | DeFi, NFTs, AI agents, Infra/Tooling, Social, Identity/Privacy, Consumer | Anchor, Client-only (web3.js/kit) | - | no |
+| [public](repos/public.md) | Other | - | - | no |
+| [public-scope](repos/public-scope.md) | Other | Anchor | - | yes |
+| [pulse-launchlens](repos/pulse-launchlens.md) | DeFi, Identity/Privacy, Consumer | - | MIT | yes |
+| [pulse-operator](repos/pulse-operator.md) | DeFi, Payments, DePIN, AI agents, Infra/Tooling, Consumer | - | MIT | yes |
