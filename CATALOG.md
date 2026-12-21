@@ -4984,3 +4984,6 @@
 | [public-scope](repos/public-scope.md) | Other | Anchor | - | yes |
 | [pulse-launchlens](repos/pulse-launchlens.md) | DeFi, Identity/Privacy, Consumer | - | MIT | yes |
 | [pulse-operator](repos/pulse-operator.md) | DeFi, Payments, DePIN, AI agents, Infra/Tooling, Consumer | - | MIT | yes |
+| [pulse-strike](repos/pulse-strike.md) | Gaming, AI agents, Infra/Tooling, Consumer | Anchor, Client-only (web3.js/kit) | - | no |
+| [pulse-terminal](repos/pulse-terminal.md) | AI agents, Social | - | - | no |
+| [pulseCast-bot](repos/pulseCast-bot.md) | DeFi, Gaming, Social, Consumer | - | - | no |
