@@ -4987,3 +4987,6 @@
 | [pulse-strike](repos/pulse-strike.md) | Gaming, AI agents, Infra/Tooling, Consumer | Anchor, Client-only (web3.js/kit) | - | no |
 | [pulse-terminal](repos/pulse-terminal.md) | AI agents, Social | - | - | no |
 | [pulseCast-bot](repos/pulseCast-bot.md) | DeFi, Gaming, Social, Consumer | - | - | no |
+| [pulso-solana](repos/pulso-solana.md) | DeFi, Payments, AI agents, Infra/Tooling, Consumer | Anchor | Apache-2.0 | yes |
+| [pulstream-plugin](repos/pulstream-plugin.md) | Infra/Tooling | Native (solana-program) | - | no |
+| [pump-guard-monorepo](repos/pump-guard-monorepo.md) | DeFi | - | MIT | no |

@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-21T09:43:33Z",
- "count": 4985,
+ "generated": "2026-12-22T09:42:53Z",
+ "count": 4988,
  "by_category": {
-  "Consumer": 2209,
-  "Infra/Tooling": 2063,
-  "DeFi": 1813,
+  "Consumer": 2210,
+  "Infra/Tooling": 2065,
+  "DeFi": 1815,
   "Other": 1272,
-  "Payments": 980,
-  "AI agents": 828,
+  "Payments": 981,
+  "AI agents": 829,
   "Social": 717,
   "Identity/Privacy": 625,
   "NFTs": 560,
@@ -16,10 +16,10 @@
   "DePIN": 247
  },
  "by_framework": {
-  "none detected": 2244,
-  "Anchor": 1807,
+  "none detected": 2245,
+  "Anchor": 1808,
   "Client-only (web3.js/kit)": 1639,
-  "Native (solana-program)": 312,
+  "Native (solana-program)": 313,
   "Pinocchio": 42,
   "Poseidon": 24,
   "Bolt (MagicBlock)": 6,
@@ -86890,8 +86890,8 @@
    "languages": [
     "HTML",
     "Python",
-    "CSS",
     "JavaScript",
+    "CSS",
     "Shell"
    ],
    "frameworks": [],
@@ -86901,15 +86901,15 @@
     "Infra/Tooling"
    ],
    "license": null,
-   "last_commit": "2026-12-21T02:05:56Z",
+   "last_commit": "2026-12-22T06:43:27Z",
    "stars_source": null,
    "has_tests": true,
    "has_anchor_toml": false,
    "cargo_manifests": 0,
    "has_package_json": false,
-   "files": 277,
+   "files": 492,
    "builds": "unverified",
-   "fork_pushed_at": "2026-12-21T02:05:58Z",
+   "fork_pushed_at": "2026-12-22T06:43:30Z",
    "readme_injection_flag": false
   },
   {
@@ -161774,6 +161774,97 @@
    "files": 0,
    "builds": "unverified",
    "fork_pushed_at": "2025-12-04T00:10:48Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/pulso-solana",
+   "fork_url": "https://github.com/Blockchains/pulso-solana",
+   "source": "MarioMatheusPombal/pulso-solana",
+   "description": "PULSO - programmable human authorization for AI agents on Solana. Agents get bounded autonomy: scoped, expiring, single-use on-chain intents.",
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "Rust",
+    "JavaScript",
+    "CSS",
+    "HTML",
+    "Python"
+   ],
+   "frameworks": [
+    "Anchor"
+   ],
+   "program_ids": [
+    "4jdHys9YsHTbVQxB6YAr7R8jsmoEy7wqcpxC9tk2dqQi"
+   ],
+   "categories": [
+    "DeFi",
+    "Payments",
+    "AI agents",
+    "Infra/Tooling",
+    "Consumer"
+   ],
+   "license": "Apache-2.0",
+   "last_commit": "2026-10-08T04:05:09Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 2,
+   "has_package_json": true,
+   "files": 744,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-10-08T04:05:12Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/pulstream-plugin",
+   "fork_url": "https://github.com/Blockchains/pulstream-plugin",
+   "source": "pulstream/pulstream-plugin",
+   "description": null,
+   "language": null,
+   "languages": [
+    "Rust"
+   ],
+   "frameworks": [
+    "Native (solana-program)"
+   ],
+   "program_ids": [],
+   "categories": [
+    "Infra/Tooling"
+   ],
+   "license": null,
+   "last_commit": "2025-10-24T08:37:56Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 2,
+   "has_package_json": false,
+   "files": 14,
+   "builds": "unverified",
+   "fork_pushed_at": "2025-10-24T08:38:01Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/pump-guard-monorepo",
+   "fork_url": "https://github.com/Blockchains/pump-guard-monorepo",
+   "source": "xaxiosai/pump-guard-monorepo",
+   "description": "Pump Guard is an open-source security layer designed to detect scam-like behaviors, analyze wallet and liquidity patterns, and generate a risk-based transparency score for any token on pump.fun.",
+   "language": null,
+   "languages": [],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "DeFi"
+   ],
+   "license": "MIT",
+   "last_commit": "2025-11-20T22:09:01Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": true,
+   "files": 90,
+   "builds": "unverified",
+   "fork_pushed_at": "2025-11-20T22:09:03Z",
    "readme_injection_flag": false
   }
  ]
