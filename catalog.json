@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-22T09:42:53Z",
- "count": 4988,
+ "generated": "2026-12-23T09:34:15Z",
+ "count": 4991,
  "by_category": {
-  "Consumer": 2210,
+  "Consumer": 2213,
   "Infra/Tooling": 2065,
-  "DeFi": 1815,
+  "DeFi": 1817,
   "Other": 1272,
   "Payments": 981,
   "AI agents": 829,
@@ -16,9 +16,9 @@
   "DePIN": 247
  },
  "by_framework": {
-  "none detected": 2245,
-  "Anchor": 1808,
-  "Client-only (web3.js/kit)": 1639,
+  "none detected": 2246,
+  "Anchor": 1809,
+  "Client-only (web3.js/kit)": 1641,
   "Native (solana-program)": 313,
   "Pinocchio": 42,
   "Poseidon": 24,
@@ -161865,6 +161865,93 @@
    "files": 90,
    "builds": "unverified",
    "fork_pushed_at": "2025-11-20T22:09:03Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/pump-lend-front-end",
+   "fork_url": "https://github.com/Blockchains/pump-lend-front-end",
+   "source": "pumplend/pump-lend-front-end",
+   "description": "Base front-end system of pumplend",
+   "language": null,
+   "languages": [
+    "TypeScript",
+    "CSS",
+    "JavaScript"
+   ],
+   "frameworks": [
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [],
+   "categories": [
+    "DeFi",
+    "Consumer"
+   ],
+   "license": "MIT",
+   "last_commit": "2025-03-10T09:24:00Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": true,
+   "files": 61,
+   "builds": "unverified",
+   "fork_pushed_at": "2025-03-10T09:24:05Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/pump-market",
+   "fork_url": "https://github.com/Blockchains/pump-market",
+   "source": "knossoscloud/pump-market",
+   "description": null,
+   "language": null,
+   "languages": [
+    "HTML"
+   ],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "DeFi",
+    "Consumer"
+   ],
+   "license": null,
+   "last_commit": "2026-04-13T08:53:01Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": false,
+   "files": 7,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-04-13T08:53:01Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/pumpling",
+   "fork_url": "https://github.com/Blockchains/pumpling",
+   "source": "dabdabych/pumpling",
+   "description": "Attention you can buy, with a receipt on Solana. Memecoin promotion pools with an on-chain, verifiable commitment to buy.",
+   "language": null,
+   "languages": [],
+   "frameworks": [
+    "Anchor",
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [
+    "4mk8SH9un549ETZatKRkths44e2RBRkFGBmTvFie2oeH"
+   ],
+   "categories": [
+    "Consumer"
+   ],
+   "license": null,
+   "last_commit": "2026-10-18T21:44:49Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 2,
+   "has_package_json": true,
+   "files": 848,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-10-18T21:44:51Z",
    "readme_injection_flag": false
   }
  ]

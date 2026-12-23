@@ -4990,3 +4990,6 @@
 | [pulso-solana](repos/pulso-solana.md) | DeFi, Payments, AI agents, Infra/Tooling, Consumer | Anchor | Apache-2.0 | yes |
 | [pulstream-plugin](repos/pulstream-plugin.md) | Infra/Tooling | Native (solana-program) | - | no |
 | [pump-guard-monorepo](repos/pump-guard-monorepo.md) | DeFi | - | MIT | no |
+| [pump-lend-front-end](repos/pump-lend-front-end.md) | DeFi, Consumer | Client-only (web3.js/kit) | MIT | no |
+| [pump-market](repos/pump-market.md) | DeFi, Consumer | - | - | no |
+| [pumpling](repos/pumpling.md) | Consumer | Anchor, Client-only (web3.js/kit) | - | yes |
