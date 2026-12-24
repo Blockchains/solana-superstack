@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-23T09:34:15Z",
- "count": 4991,
+ "generated": "2026-12-24T09:40:25Z",
+ "count": 4993,
  "by_category": {
-  "Consumer": 2213,
+  "Consumer": 2214,
   "Infra/Tooling": 2065,
-  "DeFi": 1817,
-  "Other": 1272,
+  "DeFi": 1818,
+  "Other": 1273,
   "Payments": 981,
   "AI agents": 829,
-  "Social": 717,
+  "Social": 718,
   "Identity/Privacy": 625,
   "NFTs": 560,
   "Gaming": 348,
@@ -16,7 +16,7 @@
   "DePIN": 247
  },
  "by_framework": {
-  "none detected": 2246,
+  "none detected": 2248,
   "Anchor": 1809,
   "Client-only (web3.js/kit)": 1641,
   "Native (solana-program)": 313,
@@ -161952,6 +161952,63 @@
    "files": 848,
    "builds": "unverified",
    "fork_pushed_at": "2026-10-18T21:44:51Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/pumpmarket",
+   "fork_url": "https://github.com/Blockchains/pumpmarket",
+   "source": "frankramosdev/pumpmarket",
+   "description": "Pumpmarket Crypto Prediction Market",
+   "language": null,
+   "languages": [
+    "HTML",
+    "TypeScript",
+    "CSS",
+    "JavaScript"
+   ],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "Other"
+   ],
+   "license": null,
+   "last_commit": "2026-05-12T05:42:45Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": true,
+   "files": 20,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-05-12T05:42:45Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/pumppill-hooks",
+   "fork_url": "https://github.com/Blockchains/pumppill-hooks",
+   "source": "JackedBased/pumppill-hooks",
+   "description": "On-chain launch protection for Robinhood Chain: Dev-Drip escrow + SniperRebateHook (Uniswap v4). Live, verified, ownerless.",
+   "language": null,
+   "languages": [
+    "Solidity"
+   ],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "DeFi",
+    "Social",
+    "Consumer"
+   ],
+   "license": "MIT",
+   "last_commit": "2026-09-15T21:10:58Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": false,
+   "files": 17,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-09-15T21:10:58Z",
    "readme_injection_flag": false
   }
  ]

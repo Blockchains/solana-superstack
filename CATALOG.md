@@ -4993,3 +4993,5 @@
 | [pump-lend-front-end](repos/pump-lend-front-end.md) | DeFi, Consumer | Client-only (web3.js/kit) | MIT | no |
 | [pump-market](repos/pump-market.md) | DeFi, Consumer | - | - | no |
 | [pumpling](repos/pumpling.md) | Consumer | Anchor, Client-only (web3.js/kit) | - | yes |
+| [pumpmarket](repos/pumpmarket.md) | Other | - | - | no |
+| [pumppill-hooks](repos/pumppill-hooks.md) | DeFi, Social, Consumer | - | MIT | yes |
