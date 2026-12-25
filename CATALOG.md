@@ -4995,3 +4995,5 @@
 | [pumpling](repos/pumpling.md) | Consumer | Anchor, Client-only (web3.js/kit) | - | yes |
 | [pumpmarket](repos/pumpmarket.md) | Other | - | - | no |
 | [pumppill-hooks](repos/pumppill-hooks.md) | DeFi, Social, Consumer | - | MIT | yes |
+| [pumpswap](repos/pumpswap.md) | DeFi, NFTs | Anchor, Client-only (web3.js/kit) | - | yes |
+| [punt](repos/punt.md) | AI agents, Infra/Tooling, Social | Anchor | - | yes |
