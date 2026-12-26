@@ -1,24 +1,24 @@
 {
- "generated": "2026-12-25T09:40:50Z",
- "count": 4995,
+ "generated": "2026-12-26T09:20:05Z",
+ "count": 4992,
  "by_category": {
-  "Consumer": 2214,
-  "Infra/Tooling": 2066,
-  "DeFi": 1819,
+  "Consumer": 2213,
+  "Infra/Tooling": 2065,
+  "DeFi": 1817,
   "Other": 1273,
   "Payments": 981,
-  "AI agents": 830,
-  "Social": 719,
+  "AI agents": 829,
+  "Social": 717,
   "Identity/Privacy": 625,
-  "NFTs": 561,
+  "NFTs": 560,
   "Gaming": 348,
   "DAO/Governance": 298,
   "DePIN": 247
  },
  "by_framework": {
-  "none detected": 2248,
-  "Anchor": 1811,
-  "Client-only (web3.js/kit)": 1642,
+  "none detected": 2247,
+  "Anchor": 1809,
+  "Client-only (web3.js/kit)": 1641,
   "Native (solana-program)": 313,
   "Pinocchio": 42,
   "Poseidon": 24,
@@ -119813,7 +119813,7 @@
    "has_package_json": true,
    "files": 71,
    "builds": "unverified",
-   "fork_pushed_at": "2026-12-04T06:53:03Z",
+   "fork_pushed_at": "2026-12-26T05:47:26Z",
    "readme_injection_flag": false
   },
   {
@@ -161981,100 +161981,6 @@
    "files": 20,
    "builds": "unverified",
    "fork_pushed_at": "2026-05-12T05:42:45Z",
-   "readme_injection_flag": false
-  },
-  {
-   "fork": "Blockchains/pumppill-hooks",
-   "fork_url": "https://github.com/Blockchains/pumppill-hooks",
-   "source": "JackedBased/pumppill-hooks",
-   "description": "On-chain launch protection for Robinhood Chain: Dev-Drip escrow + SniperRebateHook (Uniswap v4). Live, verified, ownerless.",
-   "language": null,
-   "languages": [
-    "Solidity"
-   ],
-   "frameworks": [],
-   "program_ids": [],
-   "categories": [
-    "DeFi",
-    "Social",
-    "Consumer"
-   ],
-   "license": "MIT",
-   "last_commit": "2026-09-15T21:10:58Z",
-   "stars_source": null,
-   "has_tests": true,
-   "has_anchor_toml": false,
-   "cargo_manifests": 0,
-   "has_package_json": false,
-   "files": 17,
-   "builds": "unverified",
-   "fork_pushed_at": "2026-09-15T21:10:58Z",
-   "readme_injection_flag": false
-  },
-  {
-   "fork": "Blockchains/pumpswap",
-   "fork_url": "https://github.com/Blockchains/pumpswap",
-   "source": "pumpswapeco/pumpswap",
-   "description": " A non-custodial Solana staking platform for projects to launch staking pools, configure rewards, support NFT boosts, and offer white-label staking experiences.",
-   "language": null,
-   "languages": [
-    "TypeScript",
-    "JavaScript",
-    "Rust",
-    "MDX",
-    "CSS"
-   ],
-   "frameworks": [
-    "Anchor",
-    "Client-only (web3.js/kit)"
-   ],
-   "program_ids": [
-    "BYc1mF65g1JNr44BWefhnhKdPLDWbxcdUoKxcoDeZMWs"
-   ],
-   "categories": [
-    "DeFi",
-    "NFTs"
-   ],
-   "license": null,
-   "last_commit": "2026-10-27T16:52:39Z",
-   "stars_source": null,
-   "has_tests": true,
-   "has_anchor_toml": true,
-   "cargo_manifests": 2,
-   "has_package_json": true,
-   "files": 241,
-   "builds": "unverified",
-   "fork_pushed_at": "2026-10-27T16:53:00Z",
-   "readme_injection_flag": false
-  },
-  {
-   "fork": "Blockchains/punt",
-   "fork_url": "https://github.com/Blockchains/punt",
-   "source": "AaronBuono/punt",
-   "description": "Live betting prediction market for pokemon packs",
-   "language": null,
-   "languages": [],
-   "frameworks": [
-    "Anchor"
-   ],
-   "program_ids": [
-    "3ke7tRTEFF8qr9pJLmufeb9xiPdatFq5K3GSqUQhbbw1"
-   ],
-   "categories": [
-    "AI agents",
-    "Infra/Tooling",
-    "Social"
-   ],
-   "license": null,
-   "last_commit": "2025-12-22T01:16:13Z",
-   "stars_source": null,
-   "has_tests": true,
-   "has_anchor_toml": true,
-   "cargo_manifests": 8,
-   "has_package_json": false,
-   "files": 185,
-   "builds": "unverified",
-   "fork_pushed_at": "2025-12-22T01:16:15Z",
    "readme_injection_flag": false
   }
  ]
