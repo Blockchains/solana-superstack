@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-27T09:39:17Z",
- "count": 4994,
+ "generated": "2026-12-28T10:36:46Z",
+ "count": 4995,
  "by_category": {
   "Consumer": 2214,
-  "Infra/Tooling": 2065,
+  "Infra/Tooling": 2066,
   "DeFi": 1819,
   "Other": 1273,
   "Payments": 981,
-  "AI agents": 829,
-  "Social": 718,
+  "AI agents": 830,
+  "Social": 719,
   "Identity/Privacy": 625,
   "NFTs": 561,
   "Gaming": 348,
@@ -17,7 +17,7 @@
  },
  "by_framework": {
   "none detected": 2248,
-  "Anchor": 1810,
+  "Anchor": 1811,
   "Client-only (web3.js/kit)": 1642,
   "Native (solana-program)": 313,
   "Pinocchio": 42,
@@ -86901,15 +86901,15 @@
     "Infra/Tooling"
    ],
    "license": null,
-   "last_commit": "2026-12-22T06:43:27Z",
+   "last_commit": "2026-12-28T09:53:05Z",
    "stars_source": null,
    "has_tests": true,
    "has_anchor_toml": false,
    "cargo_manifests": 0,
    "has_package_json": false,
-   "files": 492,
+   "files": 549,
    "builds": "unverified",
-   "fork_pushed_at": "2026-12-22T06:43:30Z",
+   "fork_pushed_at": "2026-12-28T09:53:13Z",
    "readme_injection_flag": false
   },
   {
@@ -162039,6 +162039,34 @@
    "files": 241,
    "builds": "unverified",
    "fork_pushed_at": "2026-10-27T16:53:00Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/punt",
+   "fork_url": "https://github.com/Blockchains/punt",
+   "source": "AaronBuono/punt",
+   "description": "Live betting prediction market for pokemon packs",
+   "language": null,
+   "languages": [],
+   "frameworks": [
+    "Anchor"
+   ],
+   "program_ids": [],
+   "categories": [
+    "AI agents",
+    "Infra/Tooling",
+    "Social"
+   ],
+   "license": null,
+   "last_commit": "2025-12-22T01:16:13Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 8,
+   "has_package_json": false,
+   "files": 185,
+   "builds": "unverified",
+   "fork_pushed_at": "2025-12-22T01:16:15Z",
    "readme_injection_flag": false
   }
  ]

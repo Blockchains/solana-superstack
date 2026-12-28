@@ -5,7 +5,7 @@
 - Description: Live betting prediction market for pokemon packs
 - Language: None ()
 - Frameworks: Anchor
-- Program IDs: `3ke7tRTEFF8qr9pJLmufeb9xiPdatFq5K3GSqUQhbbw1`
+- Program IDs: none found
 - Categories: AI agents, Infra/Tooling, Social
 - License: none
 - Last commit: 2025-12-22T01:16:13Z
