@@ -1,7 +1,7 @@
 # sentinelx---risk-engine-for-sol-perps
 
 - Fork: [Blockchains/sentinelx---risk-engine-for-sol-perps](https://github.com/Blockchains/sentinelx---risk-engine-for-sol-perps)
-- Original: [kairx007/sentinelx---risk-engine-for-sol-perps](https://github.com/kairx007/sentinelx---risk-engine-for-sol-perps)
+- Original: [kairx007/risk-engine-for-sol-perps](https://github.com/kairx007/risk-engine-for-sol-perps)
 - Description: 
 - Language: None (TypeScript, Rust, CSS, Shell, JavaScript, HTML)
 - Frameworks: Anchor

@@ -1,7 +1,7 @@
 # safu_solana
 
 - Fork: [Blockchains/safu_solana](https://github.com/Blockchains/safu_solana)
-- Original: [mrkanchwala/safu_solana](https://github.com/mrkanchwala/safu_solana)
+- Original: [mrkanchwala/roof_solana](https://github.com/mrkanchwala/roof_solana)
 - Description: SAFU Staking on Solana: a SOL protection pool for wallet drains, staked through Marinade
 - Language: None (Rust, TypeScript, CSS, Python, JavaScript, Shell)
 - Frameworks: Anchor

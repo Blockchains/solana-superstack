@@ -1,7 +1,7 @@
 # recursy
 
 - Fork: [Blockchains/recursy](https://github.com/Blockchains/recursy)
-- Original: [alienworld1/recursy](https://github.com/alienworld1/recursy)
+- Original: [alienworld-archive/recursy](https://github.com/alienworld-archive/recursy)
 - Description: Recursy is a non-custodial programmable payment OS on Solana
 - Language: None (TypeScript, Rust, CSS, JavaScript)
 - Frameworks: Anchor, Client-only (web3.js/kit)
