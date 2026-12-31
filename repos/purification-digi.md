@@ -3,7 +3,7 @@
 - Fork: [Blockchains/purification-digi](https://github.com/Blockchains/purification-digi)
 - Original: [spacebybase-eng/purification-digi](https://github.com/spacebybase-eng/purification-digi)
 - Description: Proof of Emotional Regulation on Solana — Colosseum Frontier 2026
-- Language: None (TypeScript, Rust, Shell)
+- Language: None ()
 - Frameworks: Anchor, Client-only (web3.js/kit)
 - Program IDs: `PuriDigiPoR1111111111111111111111111111111`
 - Categories: DePIN, Infra/Tooling, Identity/Privacy, Consumer

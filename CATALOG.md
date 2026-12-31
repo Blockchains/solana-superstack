@@ -4998,3 +4998,4 @@
 | [pumpswap](repos/pumpswap.md) | DeFi, NFTs | Anchor, Client-only (web3.js/kit) | - | yes |
 | [punt](repos/punt.md) | AI agents, Infra/Tooling, Social | Anchor | - | yes |
 | [pura-escrow](repos/pura-escrow.md) | DeFi, Payments, Infra/Tooling, Consumer | Anchor | - | no |
+| [purification-digi](repos/purification-digi.md) | DePIN, Infra/Tooling, Identity/Privacy, Consumer | Anchor, Client-only (web3.js/kit) | - | yes |

@@ -1,24 +1,24 @@
 {
- "generated": "2026-12-30T10:11:18Z",
- "count": 4996,
+ "generated": "2026-12-31T10:16:13Z",
+ "count": 4997,
  "by_category": {
-  "Consumer": 2215,
-  "Infra/Tooling": 2067,
+  "Consumer": 2216,
+  "Infra/Tooling": 2068,
   "DeFi": 1820,
   "Other": 1273,
   "Payments": 982,
   "AI agents": 830,
   "Social": 719,
-  "Identity/Privacy": 625,
+  "Identity/Privacy": 626,
   "NFTs": 561,
   "Gaming": 348,
   "DAO/Governance": 298,
-  "DePIN": 247
+  "DePIN": 248
  },
  "by_framework": {
   "none detected": 2248,
-  "Anchor": 1812,
-  "Client-only (web3.js/kit)": 1642,
+  "Anchor": 1813,
+  "Client-only (web3.js/kit)": 1643,
   "Native (solana-program)": 313,
   "Pinocchio": 42,
   "Poseidon": 24,
@@ -162103,6 +162103,38 @@
    "files": 85,
    "builds": "unverified",
    "fork_pushed_at": "2026-10-12T19:02:24Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/purification-digi",
+   "fork_url": "https://github.com/Blockchains/purification-digi",
+   "source": "spacebybase-eng/purification-digi",
+   "description": "Proof of Emotional Regulation on Solana \u2014 Colosseum Frontier 2026",
+   "language": null,
+   "languages": [],
+   "frameworks": [
+    "Anchor",
+    "Client-only (web3.js/kit)"
+   ],
+   "program_ids": [
+    "PuriDigiPoR1111111111111111111111111111111"
+   ],
+   "categories": [
+    "DePIN",
+    "Infra/Tooling",
+    "Identity/Privacy",
+    "Consumer"
+   ],
+   "license": null,
+   "last_commit": "2026-05-11T22:49:09Z",
+   "stars_source": null,
+   "has_tests": true,
+   "has_anchor_toml": true,
+   "cargo_manifests": 2,
+   "has_package_json": true,
+   "files": 18,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-05-11T22:49:19Z",
    "readme_injection_flag": false
   }
  ]
