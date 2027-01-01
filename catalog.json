@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-31T10:16:13Z",
- "count": 4997,
+ "generated": "2027-01-01T10:41:08Z",
+ "count": 4998,
  "by_category": {
-  "Consumer": 2216,
+  "Consumer": 2217,
   "Infra/Tooling": 2068,
   "DeFi": 1820,
   "Other": 1273,
@@ -11,12 +11,12 @@
   "Social": 719,
   "Identity/Privacy": 626,
   "NFTs": 561,
-  "Gaming": 348,
+  "Gaming": 349,
   "DAO/Governance": 298,
   "DePIN": 248
  },
  "by_framework": {
-  "none detected": 2248,
+  "none detected": 2249,
   "Anchor": 1813,
   "Client-only (web3.js/kit)": 1643,
   "Native (solana-program)": 313,
@@ -162135,6 +162135,31 @@
    "files": 18,
    "builds": "unverified",
    "fork_pushed_at": "2026-05-11T22:49:19Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/pushup-rpg-seeker",
+   "fork_url": "https://github.com/Blockchains/pushup-rpg-seeker",
+   "source": "yerasyla/pushup-rpg-seeker",
+   "description": "Pushup RPG: Fitness Quest, Seeker Edition. Signed APK and project information. No source code.",
+   "language": null,
+   "languages": [],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "Gaming",
+    "Consumer"
+   ],
+   "license": null,
+   "last_commit": "2026-10-04T11:04:03Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": false,
+   "files": 6,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-10-04T11:04:05Z",
    "readme_injection_flag": false
   }
  ]
