@@ -1,11 +1,11 @@
 {
- "generated": "2027-01-01T10:41:08Z",
- "count": 4998,
+ "generated": "2027-01-02T09:52:11Z",
+ "count": 4999,
  "by_category": {
   "Consumer": 2217,
   "Infra/Tooling": 2068,
   "DeFi": 1820,
-  "Other": 1273,
+  "Other": 1274,
   "Payments": 982,
   "AI agents": 830,
   "Social": 719,
@@ -16,7 +16,7 @@
   "DePIN": 248
  },
  "by_framework": {
-  "none detected": 2249,
+  "none detected": 2250,
   "Anchor": 1813,
   "Client-only (web3.js/kit)": 1643,
   "Native (solana-program)": 313,
@@ -162160,6 +162160,30 @@
    "files": 6,
    "builds": "unverified",
    "fork_pushed_at": "2026-10-04T11:04:05Z",
+   "readme_injection_flag": false
+  },
+  {
+   "fork": "Blockchains/pwa-daikogram",
+   "fork_url": "https://github.com/Blockchains/pwa-daikogram",
+   "source": "zkyuki/pwa-daikogram",
+   "description": null,
+   "language": null,
+   "languages": [],
+   "frameworks": [],
+   "program_ids": [],
+   "categories": [
+    "Other"
+   ],
+   "license": null,
+   "last_commit": "2026-05-13T04:10:39Z",
+   "stars_source": null,
+   "has_tests": false,
+   "has_anchor_toml": false,
+   "cargo_manifests": 0,
+   "has_package_json": true,
+   "files": 16,
+   "builds": "unverified",
+   "fork_pushed_at": "2026-05-13T04:10:39Z",
    "readme_injection_flag": false
   }
  ]

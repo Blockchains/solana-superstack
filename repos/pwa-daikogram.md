@@ -3,7 +3,7 @@
 - Fork: [Blockchains/pwa-daikogram](https://github.com/Blockchains/pwa-daikogram)
 - Original: [zkyuki/pwa-daikogram](https://github.com/zkyuki/pwa-daikogram)
 - Description: 
-- Language: None (JavaScript, CSS, HTML)
+- Language: None ()
 - Frameworks: none detected
 - Program IDs: none found
 - Categories: Other

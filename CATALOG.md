@@ -5000,3 +5000,4 @@
 | [pura-escrow](repos/pura-escrow.md) | DeFi, Payments, Infra/Tooling, Consumer | Anchor | - | no |
 | [purification-digi](repos/purification-digi.md) | DePIN, Infra/Tooling, Identity/Privacy, Consumer | Anchor, Client-only (web3.js/kit) | - | yes |
 | [pushup-rpg-seeker](repos/pushup-rpg-seeker.md) | Gaming, Consumer | - | - | no |
+| [pwa-daikogram](repos/pwa-daikogram.md) | Other | - | - | no |
